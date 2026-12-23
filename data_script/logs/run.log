@@ -409038,3 +409038,887 @@
 2026-12-23 00:19:52,026 - INFO - Script completed in 157.35 seconds.
 2026-12-23 00:19:52,026 - INFO - API batches processed: 20
 2026-12-23 00:19:52,026 - INFO - Company JSON files created: 390
+2026-12-23 11:21:03,553 - INFO - Script started.
+2026-12-23 11:21:03,554 - INFO - Deleted old details file: public/companies-data/details/PTEN.json
+2026-12-23 11:21:03,554 - INFO - Deleted old details file: public/companies-data/details/TXNM.json
+2026-12-23 11:21:03,554 - INFO - Deleted old details file: public/companies-data/details/CAR.json
+2026-12-23 11:21:03,554 - INFO - Deleted old details file: public/companies-data/details/XIFR.json
+2026-12-23 11:21:03,554 - INFO - Deleted old details file: public/companies-data/details/CPAY.json
+2026-12-23 11:21:03,554 - INFO - Deleted old details file: public/companies-data/details/SIEB.json
+2026-12-23 11:21:03,554 - INFO - Deleted old details file: public/companies-data/details/AAME.json
+2026-12-23 11:21:03,554 - INFO - Deleted old details file: public/companies-data/details/KRT.json
+2026-12-23 11:21:03,554 - INFO - Deleted old details file: public/companies-data/details/CDRE.json
+2026-12-23 11:21:03,554 - INFO - Deleted old details file: public/companies-data/details/PSTL.json
+2026-12-23 11:21:03,554 - INFO - Deleted old details file: public/companies-data/details/MD.json
+2026-12-23 11:21:03,555 - INFO - Deleted old details file: public/companies-data/details/MELI.json
+2026-12-23 11:21:03,555 - INFO - Deleted old details file: public/companies-data/details/ITT.json
+2026-12-23 11:21:03,555 - INFO - Deleted old details file: public/companies-data/details/BKU.json
+2026-12-23 11:21:03,555 - INFO - Deleted old details file: public/companies-data/details/MDU.json
+2026-12-23 11:21:03,555 - INFO - Deleted old details file: public/companies-data/details/CVLT.json
+2026-12-23 11:21:03,555 - INFO - Deleted old details file: public/companies-data/details/GTIM.json
+2026-12-23 11:21:03,555 - INFO - Deleted old details file: public/companies-data/details/DV.json
+2026-12-23 11:21:03,555 - INFO - Deleted old details file: public/companies-data/details/ACDC.json
+2026-12-23 11:21:03,555 - INFO - Deleted old details file: public/companies-data/details/TH.json
+2026-12-23 11:21:03,555 - INFO - Deleted old details file: public/companies-data/details/FXNC.json
+2026-12-23 11:21:03,555 - INFO - Deleted old details file: public/companies-data/details/TEAD.json
+2026-12-23 11:21:03,555 - INFO - Deleted old details file: public/companies-data/details/MTN.json
+2026-12-23 11:21:03,555 - INFO - Deleted old details file: public/companies-data/details/OPEN.json
+2026-12-23 11:21:03,555 - INFO - Deleted old details file: public/companies-data/details/LCII.json
+2026-12-23 11:21:03,555 - INFO - Deleted old details file: public/companies-data/details/DGII.json
+2026-12-23 11:21:03,556 - INFO - Deleted old details file: public/companies-data/details/OLPX.json
+2026-12-23 11:21:03,556 - INFO - Deleted old details file: public/companies-data/details/HLLY.json
+2026-12-23 11:21:03,556 - INFO - Deleted old details file: public/companies-data/details/KO.json
+2026-12-23 11:21:03,556 - INFO - Deleted old details file: public/companies-data/details/MKL.json
+2026-12-23 11:21:03,556 - INFO - Deleted old details file: public/companies-data/details/AEP.json
+2026-12-23 11:21:03,556 - INFO - Deleted old details file: public/companies-data/details/TREE.json
+2026-12-23 11:21:03,556 - INFO - Deleted old details file: public/companies-data/details/AMWD.json
+2026-12-23 11:21:03,556 - INFO - Deleted old details file: public/companies-data/details/SONO.json
+2026-12-23 11:21:03,556 - INFO - Deleted old details file: public/companies-data/details/STEL.json
+2026-12-23 11:21:03,556 - INFO - Deleted old details file: public/companies-data/details/VBIX.json
+2026-12-23 11:21:03,556 - INFO - Deleted old details file: public/companies-data/details/JRSH.json
+2026-12-23 11:21:03,556 - INFO - Deleted old details file: public/companies-data/details/PRG.json
+2026-12-23 11:21:03,556 - INFO - Deleted old details file: public/companies-data/details/TSLA.json
+2026-12-23 11:21:03,556 - INFO - Deleted old details file: public/companies-data/details/PNC.json
+2026-12-23 11:21:03,556 - INFO - Deleted old details file: public/companies-data/details/TUSK.json
+2026-12-23 11:21:03,557 - INFO - Deleted old details file: public/companies-data/details/CBRE.json
+2026-12-23 11:21:03,557 - INFO - Deleted old details file: public/companies-data/details/CZFS.json
+2026-12-23 11:21:03,557 - INFO - Deleted old details file: public/companies-data/details/BTU.json
+2026-12-23 11:21:03,557 - INFO - Deleted old details file: public/companies-data/details/AAON.json
+2026-12-23 11:21:03,557 - INFO - Deleted old details file: public/companies-data/details/CCCS.json
+2026-12-23 11:21:03,557 - INFO - Deleted old details file: public/companies-data/details/XIN.json
+2026-12-23 11:21:03,557 - INFO - Deleted old details file: public/companies-data/details/CTOS.json
+2026-12-23 11:21:03,557 - INFO - Deleted old details file: public/companies-data/details/MGRC.json
+2026-12-23 11:21:03,557 - INFO - Deleted old details file: public/companies-data/details/IESC.json
+2026-12-23 11:21:03,557 - INFO - Deleted old details file: public/companies-data/details/FIX.json
+2026-12-23 11:21:03,557 - INFO - Deleted old details file: public/companies-data/details/DHX.json
+2026-12-23 11:21:03,557 - INFO - Deleted old details file: public/companies-data/details/QRVO.json
+2026-12-23 11:21:03,557 - INFO - Deleted old details file: public/companies-data/details/BDN.json
+2026-12-23 11:21:03,557 - INFO - Deleted old details file: public/companies-data/details/ACLS.json
+2026-12-23 11:21:03,557 - INFO - Deleted old details file: public/companies-data/details/PERI.json
+2026-12-23 11:21:03,557 - INFO - Deleted old details file: public/companies-data/details/YORW.json
+2026-12-23 11:21:03,558 - INFO - Deleted old details file: public/companies-data/details/ASRT.json
+2026-12-23 11:21:03,558 - INFO - Deleted old details file: public/companies-data/details/EBS.json
+2026-12-23 11:21:03,558 - INFO - Deleted old details file: public/companies-data/details/KEYS.json
+2026-12-23 11:21:03,558 - INFO - Deleted old details file: public/companies-data/details/DPZ.json
+2026-12-23 11:21:03,558 - INFO - Deleted old details file: public/companies-data/details/SNEX.json
+2026-12-23 11:21:03,558 - INFO - Deleted old details file: public/companies-data/details/CNP.json
+2026-12-23 11:21:03,558 - INFO - Deleted old details file: public/companies-data/details/RXT.json
+2026-12-23 11:21:03,558 - INFO - Deleted old details file: public/companies-data/details/PLTK.json
+2026-12-23 11:21:03,558 - INFO - Deleted old details file: public/companies-data/details/WSBC.json
+2026-12-23 11:21:03,558 - INFO - Deleted old details file: public/companies-data/details/SCVL.json
+2026-12-23 11:21:03,558 - INFO - Deleted old details file: public/companies-data/details/SWIM.json
+2026-12-23 11:21:03,558 - INFO - Deleted old details file: public/companies-data/details/LNKB.json
+2026-12-23 11:21:03,558 - INFO - Deleted old details file: public/companies-data/details/HLT.json
+2026-12-23 11:21:03,558 - INFO - Deleted old details file: public/companies-data/details/EE.json
+2026-12-23 11:21:03,558 - INFO - Deleted old details file: public/companies-data/details/QDEL.json
+2026-12-23 11:21:03,558 - INFO - Deleted old details file: public/companies-data/details/DNUT.json
+2026-12-23 11:21:03,559 - INFO - Deleted old details file: public/companies-data/details/EHAB.json
+2026-12-23 11:21:03,559 - INFO - Deleted old details file: public/companies-data/details/LE.json
+2026-12-23 11:21:03,559 - INFO - Deleted old details file: public/companies-data/details/BIGGQ.json
+2026-12-23 11:21:03,559 - INFO - Deleted old details file: public/companies-data/details/GIII.json
+2026-12-23 11:21:03,559 - INFO - Deleted old details file: public/companies-data/details/RBA.json
+2026-12-23 11:21:03,559 - INFO - Deleted old details file: public/companies-data/details/BDC.json
+2026-12-23 11:21:03,559 - INFO - Deleted old details file: public/companies-data/details/BX.json
+2026-12-23 11:21:03,559 - INFO - Deleted old details file: public/companies-data/details/EPAC.json
+2026-12-23 11:21:03,559 - INFO - Deleted old details file: public/companies-data/details/PDLB.json
+2026-12-23 11:21:03,559 - INFO - Deleted old details file: public/companies-data/details/VLO.json
+2026-12-23 11:21:03,559 - INFO - Deleted old details file: public/companies-data/details/XHR.json
+2026-12-23 11:21:03,559 - INFO - Deleted old details file: public/companies-data/details/WS.json
+2026-12-23 11:21:03,559 - INFO - Deleted old details file: public/companies-data/details/XNET.json
+2026-12-23 11:21:03,559 - INFO - Deleted old details file: public/companies-data/details/CLF.json
+2026-12-23 11:21:03,559 - INFO - Deleted old details file: public/companies-data/details/VITL.json
+2026-12-23 11:21:03,559 - INFO - Deleted old details file: public/companies-data/details/IROQ.json
+2026-12-23 11:21:03,560 - INFO - Deleted old details file: public/companies-data/details/DVA.json
+2026-12-23 11:21:03,560 - INFO - Deleted old details file: public/companies-data/details/TRGP.json
+2026-12-23 11:21:03,560 - INFO - Deleted old details file: public/companies-data/details/AXTA.json
+2026-12-23 11:21:03,560 - INFO - Deleted old details file: public/companies-data/details/AOUT.json
+2026-12-23 11:21:03,560 - INFO - Deleted old details file: public/companies-data/details/AVAH.json
+2026-12-23 11:21:03,560 - INFO - Deleted old details file: public/companies-data/details/OPY.json
+2026-12-23 11:21:03,560 - INFO - Deleted old details file: public/companies-data/details/SWKS.json
+2026-12-23 11:21:03,560 - INFO - Deleted old details file: public/companies-data/details/COLD.json
+2026-12-23 11:21:03,560 - INFO - Deleted old details file: public/companies-data/details/RSVR.json
+2026-12-23 11:21:03,560 - INFO - Deleted old details file: public/companies-data/details/LESL.json
+2026-12-23 11:21:03,560 - INFO - Deleted old details file: public/companies-data/details/TRUP.json
+2026-12-23 11:21:03,560 - INFO - Deleted old details file: public/companies-data/details/NFLX.json
+2026-12-23 11:21:03,560 - INFO - Deleted old details file: public/companies-data/details/MLNK.json
+2026-12-23 11:21:03,560 - INFO - Deleted old details file: public/companies-data/details/HWKN.json
+2026-12-23 11:21:03,560 - INFO - Deleted old details file: public/companies-data/details/ESTC.json
+2026-12-23 11:21:03,560 - INFO - Deleted old details file: public/companies-data/details/CRC.json
+2026-12-23 11:21:03,561 - INFO - Deleted old details file: public/companies-data/details/NBBK.json
+2026-12-23 11:21:03,561 - INFO - Deleted old details file: public/companies-data/details/SBSI.json
+2026-12-23 11:21:03,561 - INFO - Deleted old details file: public/companies-data/details/HAYW.json
+2026-12-23 11:21:03,561 - INFO - Deleted old details file: public/companies-data/details/JMSB.json
+2026-12-23 11:21:03,561 - INFO - Deleted old details file: public/companies-data/details/TMP.json
+2026-12-23 11:21:03,561 - INFO - Deleted old details file: public/companies-data/details/PRAA.json
+2026-12-23 11:21:03,561 - INFO - Deleted old details file: public/companies-data/details/FERG.json
+2026-12-23 11:21:03,561 - INFO - Deleted old details file: public/companies-data/details/OPBK.json
+2026-12-23 11:21:03,561 - INFO - Deleted old details file: public/companies-data/details/GSL.json
+2026-12-23 11:21:03,561 - INFO - Deleted old details file: public/companies-data/details/CLBK.json
+2026-12-23 11:21:03,561 - INFO - Deleted old details file: public/companies-data/details/NHPAP.json
+2026-12-23 11:21:03,561 - INFO - Deleted old details file: public/companies-data/details/EAT.json
+2026-12-23 11:21:03,561 - INFO - Deleted old details file: public/companies-data/details/MET.json
+2026-12-23 11:21:03,561 - INFO - Deleted old details file: public/companies-data/details/AX.json
+2026-12-23 11:21:03,562 - INFO - Deleted old details file: public/companies-data/details/OGE.json
+2026-12-23 11:21:03,562 - INFO - Deleted old details file: public/companies-data/details/AKA.json
+2026-12-23 11:21:03,562 - INFO - Deleted old details file: public/companies-data/details/POST.json
+2026-12-23 11:21:03,562 - INFO - Deleted old details file: public/companies-data/details/VZ.json
+2026-12-23 11:21:03,562 - INFO - Deleted old details file: public/companies-data/details/CIVB.json
+2026-12-23 11:21:03,562 - INFO - Deleted old details file: public/companies-data/details/COR.json
+2026-12-23 11:21:03,562 - INFO - Deleted old details file: public/companies-data/details/NABL.json
+2026-12-23 11:21:03,562 - INFO - Deleted old details file: public/companies-data/details/SAFE.json
+2026-12-23 11:21:03,562 - INFO - Deleted old details file: public/companies-data/details/NWPP.json
+2026-12-23 11:21:03,562 - INFO - Deleted old details file: public/companies-data/details/CWCO.json
+2026-12-23 11:21:03,562 - INFO - Deleted old details file: public/companies-data/details/NHC.json
+2026-12-23 11:21:03,562 - INFO - Deleted old details file: public/companies-data/details/CSTE.json
+2026-12-23 11:21:03,562 - INFO - Deleted old details file: public/companies-data/details/LUMN.json
+2026-12-23 11:21:03,562 - INFO - Deleted old details file: public/companies-data/details/WLFC.json
+2026-12-23 11:21:03,562 - INFO - Deleted old details file: public/companies-data/details/INTU.json
+2026-12-23 11:21:03,562 - INFO - Deleted old details file: public/companies-data/details/EVI.json
+2026-12-23 11:21:03,563 - INFO - Deleted old details file: public/companies-data/details/ENB.json
+2026-12-23 11:21:03,563 - INFO - Deleted old details file: public/companies-data/details/SAIA.json
+2026-12-23 11:21:03,563 - INFO - Deleted old details file: public/companies-data/details/NSSC.json
+2026-12-23 11:21:03,563 - INFO - Deleted old details file: public/companies-data/details/CLB.json
+2026-12-23 11:21:03,563 - INFO - Deleted old details file: public/companies-data/details/ORRF.json
+2026-12-23 11:21:03,563 - INFO - Deleted old details file: public/companies-data/details/ATO.json
+2026-12-23 11:21:03,563 - INFO - Deleted old details file: public/companies-data/details/ALGM.json
+2026-12-23 11:21:03,563 - INFO - Deleted old details file: public/companies-data/details/CTO.json
+2026-12-23 11:21:03,563 - INFO - Deleted old details file: public/companies-data/details/EVCM.json
+2026-12-23 11:21:03,563 - INFO - Deleted old details file: public/companies-data/details/WING.json
+2026-12-23 11:21:03,563 - INFO - Deleted old details file: public/companies-data/details/ESQ.json
+2026-12-23 11:21:03,563 - INFO - Deleted old details file: public/companies-data/details/WTRG.json
+2026-12-23 11:21:03,563 - INFO - Deleted old details file: public/companies-data/details/UMBF.json
+2026-12-23 11:21:03,563 - INFO - Deleted old details file: public/companies-data/details/TRNS.json
+2026-12-23 11:21:03,563 - INFO - Deleted old details file: public/companies-data/details/CTRA.json
+2026-12-23 11:21:03,563 - INFO - Deleted old details file: public/companies-data/details/RLGT.json
+2026-12-23 11:21:03,563 - INFO - Deleted old details file: public/companies-data/details/UIS.json
+2026-12-23 11:21:03,564 - INFO - Deleted old details file: public/companies-data/details/LNG.json
+2026-12-23 11:21:03,564 - INFO - Deleted old details file: public/companies-data/details/YUMC.json
+2026-12-23 11:21:03,564 - INFO - Deleted old details file: public/companies-data/details/FVCB.json
+2026-12-23 11:21:03,564 - INFO - Deleted old details file: public/companies-data/details/BOSC.json
+2026-12-23 11:21:03,564 - INFO - Deleted old details file: public/companies-data/details/ANF.json
+2026-12-23 11:21:03,564 - INFO - Deleted old details file: public/companies-data/details/VATE.json
+2026-12-23 11:21:03,564 - INFO - Deleted old details file: public/companies-data/details/RYN.json
+2026-12-23 11:21:03,564 - INFO - Deleted old details file: public/companies-data/details/CRNC.json
+2026-12-23 11:21:03,564 - INFO - Deleted old details file: public/companies-data/details/OPCH.json
+2026-12-23 11:21:03,564 - INFO - Deleted old details file: public/companies-data/details/PCOR.json
+2026-12-23 11:21:03,564 - INFO - Deleted old details file: public/companies-data/details/OI.json
+2026-12-23 11:21:03,564 - INFO - Deleted old details file: public/companies-data/details/HPQ.json
+2026-12-23 11:21:03,564 - INFO - Deleted old details file: public/companies-data/details/SAFT.json
+2026-12-23 11:21:03,564 - INFO - Deleted old details file: public/companies-data/details/RBKB.json
+2026-12-23 11:21:03,564 - INFO - Deleted old details file: public/companies-data/details/LAKE.json
+2026-12-23 11:21:03,564 - INFO - Deleted old details file: public/companies-data/details/WMT.json
+2026-12-23 11:21:03,565 - INFO - Deleted old details file: public/companies-data/details/MTSI.json
+2026-12-23 11:21:03,565 - INFO - Deleted old details file: public/companies-data/details/BLCO.json
+2026-12-23 11:21:03,565 - INFO - Deleted old details file: public/companies-data/details/MOH.json
+2026-12-23 11:21:03,565 - INFO - Deleted old details file: public/companies-data/details/PAYO.json
+2026-12-23 11:21:03,565 - INFO - Deleted old details file: public/companies-data/details/CVI.json
+2026-12-23 11:21:03,565 - INFO - Deleted old details file: public/companies-data/details/TSCO.json
+2026-12-23 11:21:03,565 - INFO - Deleted old details file: public/companies-data/details/FTRE.json
+2026-12-23 11:21:03,565 - INFO - Deleted old details file: public/companies-data/details/CMPR.json
+2026-12-23 11:21:03,565 - INFO - Deleted old details file: public/companies-data/details/HTBK.json
+2026-12-23 11:21:03,565 - INFO - Deleted old details file: public/companies-data/details/ALLY.json
+2026-12-23 11:21:03,565 - INFO - Deleted old details file: public/companies-data/details/ACA.json
+2026-12-23 11:21:03,565 - INFO - Deleted old details file: public/companies-data/details/ABBV.json
+2026-12-23 11:21:03,565 - INFO - Deleted old details file: public/companies-data/details/LYV.json
+2026-12-23 11:21:03,565 - INFO - Deleted old details file: public/companies-data/details/ZIMV.json
+2026-12-23 11:21:03,565 - INFO - Deleted old details file: public/companies-data/details/DOCU.json
+2026-12-23 11:21:03,565 - INFO - Deleted old details file: public/companies-data/details/EEFT.json
+2026-12-23 11:21:03,565 - INFO - Deleted old details file: public/companies-data/details/FULT.json
+2026-12-23 11:21:03,566 - INFO - Deleted old details file: public/companies-data/details/GILT.json
+2026-12-23 11:21:03,566 - INFO - Deleted old details file: public/companies-data/details/ADEA.json
+2026-12-23 11:21:03,566 - INFO - Deleted old details file: public/companies-data/details/TBLA.json
+2026-12-23 11:21:03,566 - INFO - Deleted old details file: public/companies-data/details/CFFN.json
+2026-12-23 11:21:03,566 - INFO - Deleted old details file: public/companies-data/details/URI.json
+2026-12-23 11:21:03,566 - INFO - Deleted old details file: public/companies-data/details/DT.json
+2026-12-23 11:21:03,566 - INFO - Deleted old details file: public/companies-data/details/NFBK.json
+2026-12-23 11:21:03,566 - INFO - Deleted old details file: public/companies-data/details/DLTR.json
+2026-12-23 11:21:03,566 - INFO - Deleted old details file: public/companies-data/details/RNR.json
+2026-12-23 11:21:03,566 - INFO - Deleted old details file: public/companies-data/details/ALTG.json
+2026-12-23 11:21:03,566 - INFO - Deleted old details file: public/companies-data/details/ULTA.json
+2026-12-23 11:21:03,566 - INFO - Deleted old details file: public/companies-data/details/CP.json
+2026-12-23 11:21:03,566 - INFO - Deleted old details file: public/companies-data/details/UDR.json
+2026-12-23 11:21:03,566 - INFO - Deleted old details file: public/companies-data/details/KNX.json
+2026-12-23 11:21:03,566 - INFO - Deleted old details file: public/companies-data/details/KMI.json
+2026-12-23 11:21:03,566 - INFO - Deleted old details file: public/companies-data/details/GTX.json
+2026-12-23 11:21:03,567 - INFO - Deleted old details file: public/companies-data/details/ALG.json
+2026-12-23 11:21:03,567 - INFO - Deleted old details file: public/companies-data/details/FANG.json
+2026-12-23 11:21:03,567 - INFO - Deleted old details file: public/companies-data/details/FN.json
+2026-12-23 11:21:03,567 - INFO - Deleted old details file: public/companies-data/details/ATR.json
+2026-12-23 11:21:03,567 - INFO - Deleted old details file: public/companies-data/details/DTM.json
+2026-12-23 11:21:03,567 - INFO - Deleted old details file: public/companies-data/details/AMR.json
+2026-12-23 11:21:03,567 - INFO - Deleted old details file: public/companies-data/details/D.json
+2026-12-23 11:21:03,567 - INFO - Deleted old details file: public/companies-data/details/CTM.json
+2026-12-23 11:21:03,567 - INFO - Deleted old details file: public/companies-data/details/L.json
+2026-12-23 11:21:03,567 - INFO - Deleted old details file: public/companies-data/details/DHAI.json
+2026-12-23 11:21:03,567 - INFO - Deleted old details file: public/companies-data/details/ITRN.json
+2026-12-23 11:21:03,567 - INFO - Deleted old details file: public/companies-data/details/FFWM.json
+2026-12-23 11:21:03,567 - INFO - Deleted old details file: public/companies-data/details/CHX.json
+2026-12-23 11:21:03,567 - INFO - Deleted old details file: public/companies-data/details/HNRG.json
+2026-12-23 11:21:03,567 - INFO - Deleted old details file: public/companies-data/details/MCB.json
+2026-12-23 11:21:03,567 - INFO - Deleted old details file: public/companies-data/details/IRDM.json
+2026-12-23 11:21:03,568 - INFO - Deleted old details file: public/companies-data/details/NPK.json
+2026-12-23 11:21:03,568 - INFO - Deleted old details file: public/companies-data/details/MOS.json
+2026-12-23 11:21:03,568 - INFO - Deleted old details file: public/companies-data/details/IGT.json
+2026-12-23 11:21:03,568 - INFO - Deleted old details file: public/companies-data/details/HP.json
+2026-12-23 11:21:03,568 - INFO - Deleted old details file: public/companies-data/details/BRN.json
+2026-12-23 11:21:03,568 - INFO - Deleted old details file: public/companies-data/details/MAMO.json
+2026-12-23 11:21:03,568 - INFO - Deleted old details file: public/companies-data/details/ENVA.json
+2026-12-23 11:21:03,568 - INFO - Deleted old details file: public/companies-data/details/KEY.json
+2026-12-23 11:21:03,568 - INFO - Deleted old details file: public/companies-data/details/ROCK.json
+2026-12-23 11:21:03,568 - INFO - Deleted old details file: public/companies-data/details/FCN.json
+2026-12-23 11:21:03,568 - INFO - Deleted old details file: public/companies-data/details/CI.json
+2026-12-23 11:21:03,568 - INFO - Deleted old details file: public/companies-data/details/WOR.json
+2026-12-23 11:21:03,568 - INFO - Deleted old details file: public/companies-data/details/LVLU.json
+2026-12-23 11:21:03,568 - INFO - Deleted old details file: public/companies-data/details/SEE.json
+2026-12-23 11:21:03,568 - INFO - Deleted old details file: public/companies-data/details/WHLR.json
+2026-12-23 11:21:03,569 - INFO - Deleted old details file: public/companies-data/details/CSPI.json
+2026-12-23 11:21:03,569 - INFO - Deleted old details file: public/companies-data/details/TSEM.json
+2026-12-23 11:21:03,569 - INFO - Deleted old details file: public/companies-data/details/OMF.json
+2026-12-23 11:21:03,569 - INFO - Deleted old details file: public/companies-data/details/AMED.json
+2026-12-23 11:21:03,569 - INFO - Deleted old details file: public/companies-data/details/GTM.json
+2026-12-23 11:21:03,569 - INFO - Deleted old details file: public/companies-data/details/CERT.json
+2026-12-23 11:21:03,569 - INFO - Deleted old details file: public/companies-data/details/BATL.json
+2026-12-23 11:21:03,569 - INFO - Deleted old details file: public/companies-data/details/VTOL.json
+2026-12-23 11:21:03,569 - INFO - Deleted old details file: public/companies-data/details/DOCN.json
+2026-12-23 11:21:03,569 - INFO - Deleted old details file: public/companies-data/details/KVUE.json
+2026-12-23 11:21:03,569 - INFO - Deleted old details file: public/companies-data/details/AHH.json
+2026-12-23 11:21:03,569 - INFO - Deleted old details file: public/companies-data/details/ADV.json
+2026-12-23 11:21:03,569 - INFO - Deleted old details file: public/companies-data/details/NOG.json
+2026-12-23 11:21:03,569 - INFO - Deleted old details file: public/companies-data/details/MRVL.json
+2026-12-23 11:21:03,569 - INFO - Deleted old details file: public/companies-data/details/VSCO.json
+2026-12-23 11:21:03,569 - INFO - Deleted old details file: public/companies-data/details/BBCP.json
+2026-12-23 11:21:03,570 - INFO - Deleted old details file: public/companies-data/details/CBU.json
+2026-12-23 11:21:03,570 - INFO - Deleted old details file: public/companies-data/details/PLUS.json
+2026-12-23 11:21:03,570 - INFO - Deleted old details file: public/companies-data/details/BKNG.json
+2026-12-23 11:21:03,570 - INFO - Deleted old details file: public/companies-data/details/FE.json
+2026-12-23 11:21:03,570 - INFO - Deleted old details file: public/companies-data/details/RRBI.json
+2026-12-23 11:21:03,570 - INFO - Deleted old details file: public/companies-data/details/INN.json
+2026-12-23 11:21:03,570 - INFO - Deleted old details file: public/companies-data/details/VRSN.json
+2026-12-23 11:21:03,570 - INFO - Deleted old details file: public/companies-data/details/BRBR.json
+2026-12-23 11:21:03,570 - INFO - Deleted old details file: public/companies-data/details/MEG.json
+2026-12-23 11:21:03,570 - INFO - Deleted old details file: public/companies-data/details/ARRY.json
+2026-12-23 11:21:03,570 - INFO - Deleted old details file: public/companies-data/details/GLW.json
+2026-12-23 11:21:03,570 - INFO - Deleted old details file: public/companies-data/details/ASGN.json
+2026-12-23 11:21:03,570 - INFO - Deleted old details file: public/companies-data/details/INTA.json
+2026-12-23 11:21:03,570 - INFO - Deleted old details file: public/companies-data/details/PD.json
+2026-12-23 11:21:03,570 - INFO - Deleted old details file: public/companies-data/details/GPK.json
+2026-12-23 11:21:03,570 - INFO - Deleted old details file: public/companies-data/details/APOG.json
+2026-12-23 11:21:03,570 - INFO - Deleted old details file: public/companies-data/details/ACGL.json
+2026-12-23 11:21:03,571 - INFO - Deleted old details file: public/companies-data/details/EOG.json
+2026-12-23 11:21:03,571 - INFO - Deleted old details file: public/companies-data/details/HOLX.json
+2026-12-23 11:21:03,571 - INFO - Deleted old details file: public/companies-data/details/USPH.json
+2026-12-23 11:21:03,571 - INFO - Deleted old details file: public/companies-data/details/FLO.json
+2026-12-23 11:21:03,571 - INFO - Deleted old details file: public/companies-data/details/ACU.json
+2026-12-23 11:21:03,571 - INFO - Deleted old details file: public/companies-data/details/WEN.json
+2026-12-23 11:21:03,571 - INFO - Deleted old details file: public/companies-data/details/PLD.json
+2026-12-23 11:21:03,571 - INFO - Deleted old details file: public/companies-data/details/TTMI.json
+2026-12-23 11:21:03,571 - INFO - Deleted old details file: public/companies-data/details/IEX.json
+2026-12-23 11:21:03,571 - INFO - Deleted old details file: public/companies-data/details/RLX.json
+2026-12-23 11:21:03,571 - INFO - Deleted old details file: public/companies-data/details/COST.json
+2026-12-23 11:21:03,571 - INFO - Deleted old details file: public/companies-data/details/TCBK.json
+2026-12-23 11:21:03,571 - INFO - Deleted old details file: public/companies-data/details/TALO.json
+2026-12-23 11:21:03,571 - INFO - Deleted old details file: public/companies-data/details/GO.json
+2026-12-23 11:21:03,571 - INFO - Deleted old details file: public/companies-data/details/LMB.json
+2026-12-23 11:21:03,571 - INFO - Deleted old details file: public/companies-data/details/WEX.json
+2026-12-23 11:21:03,572 - INFO - Deleted old details file: public/companies-data/details/CTBI.json
+2026-12-23 11:21:03,572 - INFO - Deleted old details file: public/companies-data/details/MAR.json
+2026-12-23 11:21:03,572 - INFO - Deleted old details file: public/companies-data/details/AXL.json
+2026-12-23 11:21:03,572 - INFO - Deleted old details file: public/companies-data/details/JLL.json
+2026-12-23 11:21:03,572 - INFO - Deleted old details file: public/companies-data/details/WCN.json
+2026-12-23 11:21:03,572 - INFO - Deleted old details file: public/companies-data/details/LYB.json
+2026-12-23 11:21:03,572 - INFO - Deleted old details file: public/companies-data/details/VMD.json
+2026-12-23 11:21:03,572 - INFO - Deleted old details file: public/companies-data/details/CCSI.json
+2026-12-23 11:21:03,572 - INFO - Deleted old details file: public/companies-data/details/LEA.json
+2026-12-23 11:21:03,572 - INFO - Deleted old details file: public/companies-data/details/MCW.json
+2026-12-23 11:21:03,572 - INFO - Deleted old details file: public/companies-data/details/ALEX.json
+2026-12-23 11:21:03,572 - INFO - Deleted old details file: public/companies-data/details/GAP.json
+2026-12-23 11:21:03,572 - INFO - Deleted old details file: public/companies-data/details/CECO.json
+2026-12-23 11:21:03,572 - INFO - Deleted old details file: public/companies-data/details/COOK.json
+2026-12-23 11:21:03,572 - INFO - Deleted old details file: public/companies-data/details/RGP.json
+2026-12-23 11:21:03,572 - INFO - Deleted old details file: public/companies-data/details/FVRR.json
+2026-12-23 11:21:03,573 - INFO - Deleted old details file: public/companies-data/details/HLMN.json
+2026-12-23 11:21:03,573 - INFO - Deleted old details file: public/companies-data/details/HPK.json
+2026-12-23 11:21:03,573 - INFO - Deleted old details file: public/companies-data/details/MTCH.json
+2026-12-23 11:21:03,573 - INFO - Deleted old details file: public/companies-data/details/PEP.json
+2026-12-23 11:21:03,573 - INFO - Deleted old details file: public/companies-data/details/KLIC.json
+2026-12-23 11:21:03,573 - INFO - Deleted old details file: public/companies-data/details/NRG.json
+2026-12-23 11:21:03,573 - INFO - Deleted old details file: public/companies-data/details/GXO.json
+2026-12-23 11:21:03,573 - INFO - Deleted old details file: public/companies-data/details/EPRT.json
+2026-12-23 11:21:03,573 - INFO - Deleted old details file: public/companies-data/details/CIEN.json
+2026-12-23 11:21:03,573 - INFO - Deleted old details file: public/companies-data/details/NICE.json
+2026-12-23 11:21:03,573 - INFO - Deleted old details file: public/companies-data/details/UPWK.json
+2026-12-23 11:21:03,573 - INFO - Deleted old details file: public/companies-data/details/AN.json
+2026-12-23 11:21:03,573 - INFO - Deleted old details file: public/companies-data/details/CHH.json
+2026-12-23 11:21:03,573 - INFO - Deleted old details file: public/companies-data/details/NSTS.json
+2026-12-23 11:21:03,573 - INFO - Deleted old details file: public/companies-data/details/MNTK.json
+2026-12-23 11:21:03,573 - INFO - Deleted old details file: public/companies-data/details/UI.json
+2026-12-23 11:21:03,573 - INFO - Deleted old details file: public/companies-data/details/AIRS.json
+2026-12-23 11:21:03,573 - INFO - Deleted old details file: public/companies-data/details/EME.json
+2026-12-23 11:21:03,574 - INFO - Deleted old details file: public/companies-data/details/SND.json
+2026-12-23 11:21:03,574 - INFO - Deleted old details file: public/companies-data/details/FTI.json
+2026-12-23 11:21:03,574 - INFO - Deleted old details file: public/companies-data/details/HDSN.json
+2026-12-23 11:21:03,574 - INFO - Deleted old details file: public/companies-data/details/PGR.json
+2026-12-23 11:21:03,574 - INFO - Deleted old details file: public/companies-data/details/GNL.json
+2026-12-23 11:21:03,574 - INFO - Deleted old details file: public/companies-data/details/HOG.json
+2026-12-23 11:21:03,574 - INFO - Deleted old details file: public/companies-data/details/ODFL.json
+2026-12-23 11:21:03,574 - INFO - Deleted old details file: public/companies-data/details/CURV.json
+2026-12-23 11:21:03,574 - INFO - Deleted old details file: public/companies-data/details/MCY.json
+2026-12-23 11:21:03,574 - INFO - Deleted old details file: public/companies-data/details/PEB.json
+2026-12-23 11:21:03,574 - INFO - Deleted old details file: public/companies-data/details/VNDA.json
+2026-12-23 11:21:03,574 - INFO - Deleted old details file: public/companies-data/details/FIZZ.json
+2026-12-23 11:21:03,574 - INFO - Deleted old details file: public/companies-data/details/GDEN.json
+2026-12-23 11:21:03,574 - INFO - Deleted old details file: public/companies-data/details/CXXIF.json
+2026-12-23 11:21:03,574 - INFO - Deleted old details file: public/companies-data/details/LXFR.json
+2026-12-23 11:21:03,574 - INFO - Deleted old details file: public/companies-data/details/UUU.json
+2026-12-23 11:21:03,574 - INFO - Deleted old details file: public/companies-data/details/HRMY.json
+2026-12-23 11:21:03,575 - INFO - Deleted old details file: public/companies-data/details/BHE.json
+2026-12-23 11:21:03,575 - INFO - Deleted old details file: public/companies-data/details/PDEX.json
+2026-12-23 11:21:03,575 - INFO - Deleted old details file: public/companies-data/details/CASH.json
+2026-12-23 11:21:03,575 - INFO - Deleted old details file: public/companies-data/details/SVV.json
+2026-12-23 11:21:03,575 - INFO - Deleted old details file: public/companies-data/details/FC.json
+2026-12-23 11:21:03,575 - INFO - Deleted old details file: public/companies-data/details/CRSR.json
+2026-12-23 11:21:03,575 - INFO - Deleted old details file: public/companies-data/details/ATGE.json
+2026-12-23 11:21:03,575 - INFO - Deleted old details file: public/companies-data/details/MRCY.json
+2026-12-23 11:21:03,575 - INFO - Deleted old details file: public/companies-data/details/VST.json
+2026-12-23 11:21:03,575 - INFO - Deleted old details file: public/companies-data/details/LII.json
+2026-12-23 11:21:03,575 - INFO - Deleted old details file: public/companies-data/details/SOHO.json
+2026-12-23 11:21:03,575 - INFO - Deleted old details file: public/companies-data/details/INFU.json
+2026-12-23 11:21:03,575 - INFO - Deleted old details file: public/companies-data/details/JAMF.json
+2026-12-23 11:21:03,575 - INFO - Deleted old details file: public/companies-data/details/AVTR.json
+2026-12-23 11:21:03,575 - INFO - Deleted old details file: public/companies-data/details/PVH.json
+2026-12-23 11:21:03,575 - INFO - Deleted old details file: public/companies-data/details/WOW.json
+2026-12-23 11:21:03,575 - INFO - Deleted old details file: public/companies-data/details/ARW.json
+2026-12-23 11:21:03,575 - INFO - Deleted old details file: public/companies-data/details/EGY.json
+2026-12-23 11:21:03,576 - INFO - Deleted old details file: public/companies-data/details/ETWO.json
+2026-12-23 11:21:03,576 - INFO - Deleted old details file: public/companies-data/details/BJ.json
+2026-12-23 11:21:03,576 - INFO - Deleted old details file: public/companies-data/details/FLNG.json
+2026-12-23 11:21:03,576 - INFO - Deleted old details file: public/companies-data/details/SNA.json
+2026-12-23 11:21:03,576 - INFO - Deleted old details file: public/companies-data/details/NBHC.json
+2026-12-23 11:21:03,576 - INFO - Deleted old details file: public/companies-data/details/HRTG.json
+2026-12-23 11:21:03,576 - INFO - Deleted old details file: public/companies-data/details/COFS.json
+2026-12-23 11:21:03,576 - INFO - Deleted old details file: public/companies-data/details/M.json
+2026-12-23 11:21:03,576 - INFO - Deleted old details file: public/companies-data/details/FYBR.json
+2026-12-23 11:21:03,576 - INFO - Deleted old details file: public/companies-data/details/TER.json
+2026-12-23 11:21:03,576 - INFO - Deleted old details file: public/companies-data/details/AZO.json
+2026-12-23 11:21:03,576 - INFO - Deleted old details file: public/companies-data/details/FEIM.json
+2026-12-23 11:21:03,576 - INFO - Deleted old details file: public/companies-data/details/NKSH.json
+2026-12-23 11:21:03,576 - INFO - Deleted old details file: public/companies-data/details/PAYX.json
+2026-12-23 11:21:03,576 - INFO - Deleted old details file: public/companies-data/details/OPAD.json
+2026-12-23 11:21:03,576 - INFO - Deleted old details file: public/companies-data/details/NVDA.json
+2026-12-23 11:21:03,577 - INFO - Deleted old details file: public/companies-data/details/COF.json
+2026-12-23 11:21:03,577 - INFO - Deleted old details file: public/companies-data/details/XPEL.json
+2026-12-23 11:21:03,577 - INFO - Deleted old details file: public/companies-data/details/OEC.json
+2026-12-23 11:21:03,577 - INFO - Deleted old details file: public/companies-data/details/PCB.json
+2026-12-23 11:21:03,577 - INFO - Deleted old details file: public/companies-data/details/OVV.json
+2026-12-23 11:21:03,577 - INFO - Deleted old details file: public/companies-data/details/CAH.json
+2026-12-23 11:21:03,577 - INFO - Deleted old details file: public/companies-data/details/WH.json
+2026-12-23 11:21:03,577 - INFO - Deleted old details file: public/companies-data/details/WTW.json
+2026-12-23 11:21:03,577 - INFO - Deleted old details file: public/companies-data/details/SM.json
+2026-12-23 11:21:03,577 - INFO - Deleted old details file: public/companies-data/details/UPBD.json
+2026-12-23 11:21:03,577 - INFO - Deleted old details file: public/companies-data/details/CLMB.json
+2026-12-23 11:21:03,577 - INFO - Deleted old details file: public/companies-data/details/FNMA.json
+2026-12-23 11:21:03,577 - INFO - Deleted old details file: public/companies-data/details/RXO.json
+2026-12-23 11:21:03,577 - INFO - Deleted old details file: public/companies-data/details/FISI.json
+2026-12-23 11:21:03,577 - INFO - Deleted old details file: public/companies-data/details/NTB.json
+2026-12-23 11:21:03,577 - INFO - Deleted old details file: public/companies-data/details/COP.json
+2026-12-23 11:21:03,577 - INFO - Deleted old details file: public/companies-data/details/FRPH.json
+2026-12-23 11:21:03,577 - INFO - Deleted old details file: public/companies-data/details/PRVA.json
+2026-12-23 11:21:03,578 - INFO - Deleted old details file: public/companies-data/details/MPTI.json
+2026-12-23 11:21:03,578 - INFO - Deleted old details file: public/companies-data/details/BRT.json
+2026-12-23 11:21:03,578 - INFO - Deleted old details file: public/companies-data/details/SMBC.json
+2026-12-23 11:21:03,578 - INFO - Deleted old details file: public/companies-data/details/ASO.json
+2026-12-23 11:21:03,578 - INFO - Deleted old details file: public/companies-data/details/ADBE.json
+2026-12-23 11:21:03,578 - INFO - Deleted old details file: public/companies-data/details/AMTM.json
+2026-12-23 11:21:03,578 - INFO - Deleted old summary file: public/companies-data/companies.json
+2026-12-23 11:21:04,083 - INFO - Parsed Excel: 390 companies loaded from sheets ['2023', '2024'].
+2026-12-23 11:21:04,083 - INFO - API request: yf.download(batch=['AAME', 'AAON', 'ABBV', 'ACA', 'ACDC', 'ACGL', 'ACLS', 'ACU', 'ADBE', 'ADEA', 'ADV', 'AEP', 'AHH', 'AIRS', 'AKA', 'ALEX', 'ALGM', 'ALG', 'ALLY', 'ALTG'], period='5y', interval='1d', group_by='ticker', progress=False, auto_adjust=False)
+2026-12-23 11:21:05,386 - ERROR - 
+2 Failed downloads:
+2026-12-23 11:21:05,386 - ERROR - ['ALEX', 'AHH']: YFPricesMissingError('possibly delisted; no price data found  (period=5y)')
+2026-12-23 11:21:05,462 - INFO - API request for batch ['AAME', 'AAON', 'ABBV', 'ACA', 'ACDC', 'ACGL', 'ACLS', 'ACU', 'ADBE', 'ADEA', 'ADV', 'AEP', 'AHH', 'AIRS', 'AKA', 'ALEX', 'ALGM', 'ALG', 'ALLY', 'ALTG'] completed in 1.38 seconds.
+2026-12-23 11:21:05,477 - ERROR - Latest price for AAME is NaN or None. Using most recent non-NaN price: 1.6699999570846558 (date: 2026-12-21 00:00:00)
+2026-12-23 11:21:05,491 - ERROR - Latest price for AAON is NaN or None. Using most recent non-NaN price: 89.33999633789062 (date: 2026-12-21 00:00:00)
+2026-12-23 11:21:05,505 - ERROR - Latest price for ABBV is NaN or None. Using most recent non-NaN price: 287.3299865722656 (date: 2026-12-21 00:00:00)
+2026-12-23 11:21:05,517 - ERROR - Latest price for ACA is NaN or None. Using most recent non-NaN price: 149.14999389648438 (date: 2026-10-22 00:00:00)
+2026-12-23 11:21:05,531 - ERROR - Latest price for ACDC is NaN or None. Using most recent non-NaN price: 3.4600000381469727 (date: 2026-12-21 00:00:00)
+2026-12-23 11:21:05,545 - ERROR - Latest price for ACGL is NaN or None. Using most recent non-NaN price: 100.77999877929688 (date: 2026-12-21 00:00:00)
+2026-12-23 11:21:05,560 - ERROR - Latest price for ACLS is NaN or None. Using most recent non-NaN price: 105.1500015258789 (date: 2026-12-21 00:00:00)
+2026-12-23 11:21:05,573 - ERROR - Latest price for ACU is NaN or None. Using most recent non-NaN price: 64.51000213623047 (date: 2026-12-21 00:00:00)
+2026-12-23 11:21:05,587 - ERROR - Latest price for ADBE is NaN or None. Using most recent non-NaN price: 202.61000061035156 (date: 2026-12-21 00:00:00)
+2026-12-23 11:21:05,615 - ERROR - Latest price for ADV is NaN or None. Using most recent non-NaN price: 22.8799991607666 (date: 2026-12-21 00:00:00)
+2026-12-23 11:21:05,629 - ERROR - Latest price for AEP is NaN or None. Using most recent non-NaN price: 124.05000305175781 (date: 2026-12-21 00:00:00)
+2026-12-23 11:21:05,642 - ERROR - Latest price for AHH is NaN or None. Using most recent non-NaN price: None (date: None)
+2026-12-23 11:21:05,656 - ERROR - Latest price for AIRS is NaN or None. Using most recent non-NaN price: 0.8899999856948853 (date: 2026-12-21 00:00:00)
+2026-12-23 11:21:05,670 - ERROR - Latest price for AKA is NaN or None. Using most recent non-NaN price: 9.229999542236328 (date: 2026-12-21 00:00:00)
+2026-12-23 11:21:05,683 - ERROR - Latest price for ALEX is NaN or None. Using most recent non-NaN price: None (date: None)
+2026-12-23 11:21:05,697 - ERROR - Latest price for ALGM is NaN or None. Using most recent non-NaN price: 34.9900016784668 (date: 2026-12-21 00:00:00)
+2026-12-23 11:21:05,711 - ERROR - Latest price for ALG is NaN or None. Using most recent non-NaN price: 144.14999389648438 (date: 2026-12-21 00:00:00)
+2026-12-23 11:21:05,725 - ERROR - Latest price for ALLY is NaN or None. Using most recent non-NaN price: 36.959999084472656 (date: 2026-12-21 00:00:00)
+2026-12-23 11:21:05,739 - ERROR - Latest price for ALTG is NaN or None. Using most recent non-NaN price: 7.630000114440918 (date: 2026-12-21 00:00:00)
+2026-12-23 11:21:10,740 - INFO - API request: yf.download(batch=['AMED', 'AMR', 'AMTM', 'AMWD', 'ANF', 'AN', 'AOUT', 'APOG', 'ARRY', 'ARW', 'ASGN', 'ASO', 'ASRT', 'ATGE', 'ATO', 'ATR', 'AVAH', 'AVTR', 'AXL', 'AXTA'], period='5y', interval='1d', group_by='ticker', progress=False, auto_adjust=False)
+2026-12-23 11:21:11,350 - ERROR - HTTP Error 404: 
+2026-12-23 11:21:11,814 - ERROR - 
+5 Failed downloads:
+2026-12-23 11:21:11,814 - ERROR - ['AXL', 'ASGN', 'AMWD', 'ATGE']: YFPricesMissingError('possibly delisted; no price data found  (period=5y)')
+2026-12-23 11:21:11,814 - ERROR - ['AMED']: YFPricesMissingError('possibly delisted; no price data found  (period=5y) (Yahoo error = "No data found, symbol may be delisted")')
+2026-12-23 11:21:11,838 - INFO - API request for batch ['AMED', 'AMR', 'AMTM', 'AMWD', 'ANF', 'AN', 'AOUT', 'APOG', 'ARRY', 'ARW', 'ASGN', 'ASO', 'ASRT', 'ATGE', 'ATO', 'ATR', 'AVAH', 'AVTR', 'AXL', 'AXTA'] completed in 1.10 seconds.
+2026-12-23 11:21:11,851 - ERROR - Latest price for AMED is NaN or None. Using most recent non-NaN price: None (date: None)
+2026-12-23 11:21:11,865 - ERROR - Latest price for AMR is NaN or None. Using most recent non-NaN price: 142.3300018310547 (date: 2026-12-21 00:00:00)
+2026-12-23 11:21:11,879 - ERROR - Latest price for AMTM is NaN or None. Using most recent non-NaN price: 25.040000915527344 (date: 2026-12-21 00:00:00)
+2026-12-23 11:21:11,892 - ERROR - Latest price for AMWD is NaN or None. Using most recent non-NaN price: None (date: None)
+2026-12-23 11:21:11,906 - ERROR - Latest price for ANF is NaN or None. Using most recent non-NaN price: 179.52000427246094 (date: 2026-12-21 00:00:00)
+2026-12-23 11:21:11,920 - ERROR - Latest price for AN is NaN or None. Using most recent non-NaN price: 177.0500030517578 (date: 2026-12-21 00:00:00)
+2026-12-23 11:21:11,934 - ERROR - Latest price for AOUT is NaN or None. Using most recent non-NaN price: 16.780000686645508 (date: 2026-12-21 00:00:00)
+2026-12-23 11:21:11,949 - ERROR - Latest price for APOG is NaN or None. Using most recent non-NaN price: 42.91999816894531 (date: 2026-12-21 00:00:00)
+2026-12-23 11:21:11,963 - ERROR - Latest price for ARRY is NaN or None. Using most recent non-NaN price: 4.079999923706055 (date: 2026-12-21 00:00:00)
+2026-12-23 11:21:11,977 - ERROR - Latest price for ARW is NaN or None. Using most recent non-NaN price: 174.1199951171875 (date: 2026-12-21 00:00:00)
+2026-12-23 11:21:11,990 - ERROR - Latest price for ASGN is NaN or None. Using most recent non-NaN price: None (date: None)
+2026-12-23 11:21:12,027 - ERROR - Latest price for ASO is NaN or None. Using most recent non-NaN price: 57.2400016784668 (date: 2026-12-21 00:00:00)
+2026-12-23 11:21:12,040 - ERROR - Latest price for ASRT is NaN or None. Using most recent non-NaN price: 23.5 (date: 2026-06-15 00:00:00)
+2026-12-23 11:21:12,053 - ERROR - Latest price for ATGE is NaN or None. Using most recent non-NaN price: None (date: None)
+2026-12-23 11:21:12,067 - ERROR - Latest price for ATO is NaN or None. Using most recent non-NaN price: 163.47999572753906 (date: 2026-12-21 00:00:00)
+2026-12-23 11:21:12,081 - ERROR - Latest price for ATR is NaN or None. Using most recent non-NaN price: 132.52000427246094 (date: 2026-12-21 00:00:00)
+2026-12-23 11:21:12,095 - ERROR - Latest price for AVAH is NaN or None. Using most recent non-NaN price: 13.199999809265137 (date: 2026-12-21 00:00:00)
+2026-12-23 11:21:12,110 - ERROR - Latest price for AVTR is NaN or None. Using most recent non-NaN price: 14.039999961853027 (date: 2026-12-21 00:00:00)
+2026-12-23 11:21:12,122 - ERROR - Latest price for AXL is NaN or None. Using most recent non-NaN price: None (date: None)
+2026-12-23 11:21:12,136 - ERROR - Latest price for AXTA is NaN or None. Using most recent non-NaN price: 37.2400016784668 (date: 2026-12-21 00:00:00)
+2026-12-23 11:21:17,137 - INFO - API request: yf.download(batch=['AX', 'AZO', 'BATL', 'BBCP', 'BDC', 'BDN', 'BHE', 'BIGGQ', 'BJ', 'BKNG', 'BKU', 'BLCO', 'BOSC', 'BRBR', 'BRN', 'BRT', 'BTU', 'BX', 'CAH', 'CAR'], period='5y', interval='1d', group_by='ticker', progress=False, auto_adjust=False)
+2026-12-23 11:21:18,124 - INFO - API request for batch ['AX', 'AZO', 'BATL', 'BBCP', 'BDC', 'BDN', 'BHE', 'BIGGQ', 'BJ', 'BKNG', 'BKU', 'BLCO', 'BOSC', 'BRBR', 'BRN', 'BRT', 'BTU', 'BX', 'CAH', 'CAR'] completed in 0.99 seconds.
+2026-12-23 11:21:18,138 - ERROR - Latest price for AX is NaN or None. Using most recent non-NaN price: 79.55999755859375 (date: 2026-12-21 00:00:00)
+2026-12-23 11:21:18,153 - ERROR - Latest price for AZO is NaN or None. Using most recent non-NaN price: 2932.510009765625 (date: 2026-12-21 00:00:00)
+2026-12-23 11:21:18,167 - ERROR - Latest price for BATL is NaN or None. Using most recent non-NaN price: 0.5370000004768372 (date: 2026-12-21 00:00:00)
+2026-12-23 11:21:18,181 - ERROR - Latest price for BBCP is NaN or None. Using most recent non-NaN price: 9.270000457763672 (date: 2026-12-21 00:00:00)
+2026-12-23 11:21:18,196 - ERROR - Latest price for BDC is NaN or None. Using most recent non-NaN price: 105.55999755859375 (date: 2026-12-21 00:00:00)
+2026-12-23 11:21:18,210 - ERROR - Latest price for BDN is NaN or None. Using most recent non-NaN price: 3.0299999713897705 (date: 2026-12-21 00:00:00)
+2026-12-23 11:21:18,224 - ERROR - Latest price for BHE is NaN or None. Using most recent non-NaN price: 62.650001525878906 (date: 2026-12-21 00:00:00)
+2026-12-23 11:21:18,253 - ERROR - Latest price for BJ is NaN or None. Using most recent non-NaN price: 93.54000091552734 (date: 2026-12-21 00:00:00)
+2026-12-23 11:21:18,267 - ERROR - Latest price for BKNG is NaN or None. Using most recent non-NaN price: 151.25 (date: 2026-12-21 00:00:00)
+2026-12-23 11:21:18,281 - ERROR - Latest price for BKU is NaN or None. Using most recent non-NaN price: 36.9900016784668 (date: 2026-12-21 00:00:00)
+2026-12-23 11:21:18,295 - ERROR - Latest price for BLCO is NaN or None. Using most recent non-NaN price: 19.3700008392334 (date: 2026-12-21 00:00:00)
+2026-12-23 11:21:18,309 - ERROR - Latest price for BOSC is NaN or None. Using most recent non-NaN price: 3.950000047683716 (date: 2026-12-21 00:00:00)
+2026-12-23 11:21:18,323 - ERROR - Latest price for BRBR is NaN or None. Using most recent non-NaN price: 17.239999771118164 (date: 2026-12-21 00:00:00)
+2026-12-23 11:21:18,340 - ERROR - Latest price for BRN is NaN or None. Using most recent non-NaN price: 0.7300000190734863 (date: 2026-12-21 00:00:00)
+2026-12-23 11:21:18,354 - ERROR - Latest price for BRT is NaN or None. Using most recent non-NaN price: 12.399999618530273 (date: 2026-12-21 00:00:00)
+2026-12-23 11:21:18,368 - ERROR - Latest price for BTU is NaN or None. Using most recent non-NaN price: 16.360000610351562 (date: 2026-12-21 00:00:00)
+2026-12-23 11:21:18,382 - ERROR - Latest price for BX is NaN or None. Using most recent non-NaN price: 115.61000061035156 (date: 2026-12-21 00:00:00)
+2026-12-23 11:21:18,396 - ERROR - Latest price for CAH is NaN or None. Using most recent non-NaN price: 270.17999267578125 (date: 2026-12-21 00:00:00)
+2026-12-23 11:21:18,410 - ERROR - Latest price for CAR is NaN or None. Using most recent non-NaN price: 148.4600067138672 (date: 2026-12-21 00:00:00)
+2026-12-23 11:21:23,411 - INFO - API request: yf.download(batch=['CASH', 'CBRE', 'CBU', 'CCCS', 'CCSI', 'CDRE', 'CECO', 'CERT', 'CFFN', 'CHH', 'CHX', 'CIEN', 'CIVB', 'CI', 'CLBK', 'CLB', 'CLF', 'CLMB', 'CMPR', 'CNP'], period='5y', interval='1d', group_by='ticker', progress=False, auto_adjust=False)
+2026-12-23 11:21:24,542 - ERROR - HTTP Error 404: 
+2026-12-23 11:21:24,809 - ERROR - 
+2 Failed downloads:
+2026-12-23 11:21:24,809 - ERROR - ['CCCS']: YFPricesMissingError('possibly delisted; no price data found  (period=5y)')
+2026-12-23 11:21:24,809 - ERROR - ['CHX']: YFPricesMissingError('possibly delisted; no price data found  (period=5y) (Yahoo error = "No data found, symbol may be delisted")')
+2026-12-23 11:21:24,868 - INFO - API request for batch ['CASH', 'CBRE', 'CBU', 'CCCS', 'CCSI', 'CDRE', 'CECO', 'CERT', 'CFFN', 'CHH', 'CHX', 'CIEN', 'CIVB', 'CI', 'CLBK', 'CLB', 'CLF', 'CLMB', 'CMPR', 'CNP'] completed in 1.46 seconds.
+2026-12-23 11:21:24,882 - ERROR - Latest price for CASH is NaN or None. Using most recent non-NaN price: 64.23999786376953 (date: 2026-12-21 00:00:00)
+2026-12-23 11:21:24,897 - ERROR - Latest price for CBRE is NaN or None. Using most recent non-NaN price: 135.3699951171875 (date: 2026-12-21 00:00:00)
+2026-12-23 11:21:24,911 - ERROR - Latest price for CBU is NaN or None. Using most recent non-NaN price: 52.70000076293945 (date: 2026-12-21 00:00:00)
+2026-12-23 11:21:24,925 - ERROR - Latest price for CCCS is NaN or None. Using most recent non-NaN price: None (date: None)
+2026-12-23 11:21:24,939 - ERROR - Latest price for CCSI is NaN or None. Using most recent non-NaN price: 35.91999816894531 (date: 2026-12-21 00:00:00)
+2026-12-23 11:21:24,954 - ERROR - Latest price for CDRE is NaN or None. Using most recent non-NaN price: 32.2599983215332 (date: 2026-12-21 00:00:00)
+2026-12-23 11:21:24,968 - ERROR - Latest price for CECO is NaN or None. Using most recent non-NaN price: 67.0 (date: 2026-12-21 00:00:00)
+2026-12-23 11:21:24,983 - ERROR - Latest price for CERT is NaN or None. Using most recent non-NaN price: 11.0 (date: 2026-12-21 00:00:00)
+2026-12-23 11:21:24,997 - ERROR - Latest price for CFFN is NaN or None. Using most recent non-NaN price: 6.980000019073486 (date: 2026-12-21 00:00:00)
+2026-12-23 11:21:25,012 - ERROR - Latest price for CHH is NaN or None. Using most recent non-NaN price: 114.87000274658203 (date: 2026-12-21 00:00:00)
+2026-12-23 11:21:25,026 - ERROR - Latest price for CHX is NaN or None. Using most recent non-NaN price: None (date: None)
+2026-12-23 11:21:25,041 - ERROR - Latest price for CIEN is NaN or None. Using most recent non-NaN price: 293.55999755859375 (date: 2026-12-21 00:00:00)
+2026-12-23 11:21:25,055 - ERROR - Latest price for CIVB is NaN or None. Using most recent non-NaN price: 24.3799991607666 (date: 2026-12-21 00:00:00)
+2026-12-23 11:21:25,070 - ERROR - Latest price for CI is NaN or None. Using most recent non-NaN price: 260.6300048828125 (date: 2026-12-21 00:00:00)
+2026-12-23 11:21:25,085 - ERROR - Latest price for CLBK is NaN or None. Using most recent non-NaN price: 9.819999694824219 (date: 2026-12-21 00:00:00)
+2026-12-23 11:21:25,100 - ERROR - Latest price for CLB is NaN or None. Using most recent non-NaN price: 8.25 (date: 2026-12-21 00:00:00)
+2026-12-23 11:21:25,114 - ERROR - Latest price for CLF is NaN or None. Using most recent non-NaN price: 12.5 (date: 2026-12-21 00:00:00)
+2026-12-23 11:21:25,129 - ERROR - Latest price for CLMB is NaN or None. Using most recent non-NaN price: 45.369998931884766 (date: 2026-12-21 00:00:00)
+2026-12-23 11:21:25,143 - ERROR - Latest price for CMPR is NaN or None. Using most recent non-NaN price: 51.97999954223633 (date: 2026-12-21 00:00:00)
+2026-12-23 11:21:25,158 - ERROR - Latest price for CNP is NaN or None. Using most recent non-NaN price: 39.880001068115234 (date: 2026-12-21 00:00:00)
+2026-12-23 11:21:30,158 - INFO - API request: yf.download(batch=['COF', 'COFS', 'COLD', 'COOK', 'COP', 'COR', 'COST', 'CPAY', 'CP', 'CRC', 'CRNC', 'CRSR', 'CSPI', 'CSTE', 'CTBI', 'CTM', 'CTO', 'CTOS', 'CTRA', 'CURV'], period='5y', interval='1d', group_by='ticker', progress=False, auto_adjust=False)
+2026-12-23 11:21:31,201 - ERROR - 
+1 Failed download:
+2026-12-23 11:21:31,201 - ERROR - ['CTRA']: YFPricesMissingError('possibly delisted; no price data found  (period=5y)')
+2026-12-23 11:21:31,228 - INFO - API request for batch ['COF', 'COFS', 'COLD', 'COOK', 'COP', 'COR', 'COST', 'CPAY', 'CP', 'CRC', 'CRNC', 'CRSR', 'CSPI', 'CSTE', 'CTBI', 'CTM', 'CTO', 'CTOS', 'CTRA', 'CURV'] completed in 1.07 seconds.
+2026-12-23 11:21:31,243 - ERROR - Latest price for COF is NaN or None. Using most recent non-NaN price: 170.3699951171875 (date: 2026-12-21 00:00:00)
+2026-12-23 11:21:31,258 - ERROR - Latest price for COFS is NaN or None. Using most recent non-NaN price: 30.770000457763672 (date: 2026-12-21 00:00:00)
+2026-12-23 11:21:31,272 - ERROR - Latest price for COLD is NaN or None. Using most recent non-NaN price: 15.170000076293945 (date: 2026-12-21 00:00:00)
+2026-12-23 11:21:31,286 - ERROR - Latest price for COOK is NaN or None. Using most recent non-NaN price: 44.54999923706055 (date: 2026-12-21 00:00:00)
+2026-12-23 11:21:31,301 - ERROR - Latest price for COP is NaN or None. Using most recent non-NaN price: 132.3699951171875 (date: 2026-12-21 00:00:00)
+2026-12-23 11:21:31,315 - ERROR - Latest price for COR is NaN or None. Using most recent non-NaN price: 350.1400146484375 (date: 2026-12-21 00:00:00)
+2026-12-23 11:21:31,330 - ERROR - Latest price for COST is NaN or None. Using most recent non-NaN price: 1030.56005859375 (date: 2026-12-21 00:00:00)
+2026-12-23 11:21:31,344 - ERROR - Latest price for CPAY is NaN or None. Using most recent non-NaN price: 458.6300048828125 (date: 2026-12-21 00:00:00)
+2026-12-23 11:21:31,359 - ERROR - Latest price for CP is NaN or None. Using most recent non-NaN price: 90.41999816894531 (date: 2026-12-21 00:00:00)
+2026-12-23 11:21:31,373 - ERROR - Latest price for CRC is NaN or None. Using most recent non-NaN price: 40.2599983215332 (date: 2026-12-21 00:00:00)
+2026-12-23 11:21:31,388 - ERROR - Latest price for CRNC is NaN or None. Using most recent non-NaN price: 8.585000038146973 (date: 2026-12-21 00:00:00)
+2026-12-23 11:21:31,403 - ERROR - Latest price for CRSR is NaN or None. Using most recent non-NaN price: 11.630000114440918 (date: 2026-12-21 00:00:00)
+2026-12-23 11:21:31,442 - ERROR - Latest price for CSPI is NaN or None. Using most recent non-NaN price: 6.550000190734863 (date: 2026-12-21 00:00:00)
+2026-12-23 11:21:31,457 - ERROR - Latest price for CSTE is NaN or None. Using most recent non-NaN price: 0.10000000149011612 (date: 2026-12-21 00:00:00)
+2026-12-23 11:21:31,471 - ERROR - Latest price for CTBI is NaN or None. Using most recent non-NaN price: 60.02000045776367 (date: 2026-12-21 00:00:00)
+2026-12-23 11:21:31,485 - ERROR - Latest price for CTM is NaN or None. Using most recent non-NaN price: 0.49000000953674316 (date: 2026-12-21 00:00:00)
+2026-12-23 11:21:31,500 - ERROR - Latest price for CTO is NaN or None. Using most recent non-NaN price: 18.889999389648438 (date: 2026-12-21 00:00:00)
+2026-12-23 11:21:31,514 - ERROR - Latest price for CTOS is NaN or None. Using most recent non-NaN price: 9.5 (date: 2026-12-21 00:00:00)
+2026-12-23 11:21:31,528 - ERROR - Latest price for CTRA is NaN or None. Using most recent non-NaN price: None (date: None)
+2026-12-23 11:21:31,542 - ERROR - Latest price for CURV is NaN or None. Using most recent non-NaN price: 1.399999976158142 (date: 2026-12-21 00:00:00)
+2026-12-23 11:21:36,543 - INFO - API request: yf.download(batch=['CVI', 'CVLT', 'CWCO', 'CXXIF', 'CZFS', 'DGII', 'DHAI', 'DHX', 'DLTR', 'DNUT', 'DOCN', 'DOCU', 'DPZ', 'DTM', 'DT', 'DVA', 'DV', 'D', 'EAT', 'ENB'], period='5y', interval='1d', group_by='ticker', progress=False, auto_adjust=False)
+2026-12-23 11:21:37,564 - ERROR - 
+1 Failed download:
+2026-12-23 11:21:37,564 - ERROR - ['CXXIF']: YFPricesMissingError('possibly delisted; no price data found  (period=5y) (Yahoo error = "No data found, symbol may be delisted")')
+2026-12-23 11:21:37,591 - INFO - API request for batch ['CVI', 'CVLT', 'CWCO', 'CXXIF', 'CZFS', 'DGII', 'DHAI', 'DHX', 'DLTR', 'DNUT', 'DOCN', 'DOCU', 'DPZ', 'DTM', 'DT', 'DVA', 'DV', 'D', 'EAT', 'ENB'] completed in 1.05 seconds.
+2026-12-23 11:21:37,606 - ERROR - Latest price for CVI is NaN or None. Using most recent non-NaN price: 25.31999969482422 (date: 2026-12-21 00:00:00)
+2026-12-23 11:21:37,621 - ERROR - Latest price for CVLT is NaN or None. Using most recent non-NaN price: 180.9199981689453 (date: 2026-12-21 00:00:00)
+2026-12-23 11:21:37,635 - ERROR - Latest price for CWCO is NaN or None. Using most recent non-NaN price: 24.889999389648438 (date: 2026-12-21 00:00:00)
+2026-12-23 11:21:37,649 - ERROR - Latest price for CXXIF is NaN or None. Using most recent non-NaN price: None (date: None)
+2026-12-23 11:21:37,663 - ERROR - Latest price for CZFS is NaN or None. Using most recent non-NaN price: 72.33999633789062 (date: 2026-12-21 00:00:00)
+2026-12-23 11:21:37,677 - ERROR - Latest price for DGII is NaN or None. Using most recent non-NaN price: 62.310001373291016 (date: 2026-12-21 00:00:00)
+2026-12-23 11:21:37,706 - ERROR - Latest price for DHX is NaN or None. Using most recent non-NaN price: 4.199999809265137 (date: 2026-12-21 00:00:00)
+2026-12-23 11:21:37,720 - ERROR - Latest price for DLTR is NaN or None. Using most recent non-NaN price: 145.5 (date: 2026-12-21 00:00:00)
+2026-12-23 11:21:37,734 - ERROR - Latest price for DNUT is NaN or None. Using most recent non-NaN price: 2.880000114440918 (date: 2026-12-21 00:00:00)
+2026-12-23 11:21:37,749 - ERROR - Latest price for DOCN is NaN or None. Using most recent non-NaN price: 83.58999633789062 (date: 2026-12-21 00:00:00)
+2026-12-23 11:21:37,763 - ERROR - Latest price for DOCU is NaN or None. Using most recent non-NaN price: 79.5999984741211 (date: 2026-12-21 00:00:00)
+2026-12-23 11:21:37,777 - ERROR - Latest price for DPZ is NaN or None. Using most recent non-NaN price: 365.7900085449219 (date: 2026-12-21 00:00:00)
+2026-12-23 11:21:37,792 - ERROR - Latest price for DTM is NaN or None. Using most recent non-NaN price: 124.0999984741211 (date: 2026-12-21 00:00:00)
+2026-12-23 11:21:37,806 - ERROR - Latest price for DT is NaN or None. Using most recent non-NaN price: 51.56999969482422 (date: 2026-12-21 00:00:00)
+2026-12-23 11:21:37,820 - ERROR - Latest price for DVA is NaN or None. Using most recent non-NaN price: 161.6199951171875 (date: 2026-12-21 00:00:00)
+2026-12-23 11:21:37,833 - ERROR - Latest price for DV is NaN or None. Using most recent non-NaN price: 13.619999885559082 (date: 2026-11-27 00:00:00)
+2026-12-23 11:21:37,848 - ERROR - Latest price for D is NaN or None. Using most recent non-NaN price: 65.4800033569336 (date: 2026-12-21 00:00:00)
+2026-12-23 11:21:37,862 - ERROR - Latest price for EAT is NaN or None. Using most recent non-NaN price: 219.6699981689453 (date: 2026-12-21 00:00:00)
+2026-12-23 11:21:37,877 - ERROR - Latest price for ENB is NaN or None. Using most recent non-NaN price: 48.2599983215332 (date: 2026-12-21 00:00:00)
+2026-12-23 11:21:42,877 - INFO - API request: yf.download(batch=['EBS', 'EEFT', 'EE', 'EGY', 'EHAB', 'EME', 'ENVA', 'EOG', 'KMI', 'EPAC', 'EPRT', 'ESQ', 'ESTC', 'ETWO', 'EVCM', 'EVI', 'FANG', 'FCN', 'FC', 'FEIM'], period='5y', interval='1d', group_by='ticker', progress=False, auto_adjust=False)
+2026-12-23 11:21:43,950 - ERROR - 
+2 Failed downloads:
+2026-12-23 11:21:43,950 - ERROR - ['EHAB']: YFPricesMissingError('possibly delisted; no price data found  (period=5y)')
+2026-12-23 11:21:43,950 - ERROR - ['ETWO']: YFPricesMissingError('possibly delisted; no price data found  (period=5y) (Yahoo error = "No data found, symbol may be delisted")')
+2026-12-23 11:21:44,006 - INFO - API request for batch ['EBS', 'EEFT', 'EE', 'EGY', 'EHAB', 'EME', 'ENVA', 'EOG', 'KMI', 'EPAC', 'EPRT', 'ESQ', 'ESTC', 'ETWO', 'EVCM', 'EVI', 'FANG', 'FCN', 'FC', 'FEIM'] completed in 1.13 seconds.
+2026-12-23 11:21:44,021 - ERROR - Latest price for EBS is NaN or None. Using most recent non-NaN price: 5.610000133514404 (date: 2026-12-21 00:00:00)
+2026-12-23 11:21:44,036 - ERROR - Latest price for EEFT is NaN or None. Using most recent non-NaN price: 70.55000305175781 (date: 2026-12-21 00:00:00)
+2026-12-23 11:21:44,050 - ERROR - Latest price for EE is NaN or None. Using most recent non-NaN price: 42.849998474121094 (date: 2026-12-21 00:00:00)
+2026-12-23 11:21:44,064 - ERROR - Latest price for EGY is NaN or None. Using most recent non-NaN price: 4.489999771118164 (date: 2026-12-21 00:00:00)
+2026-12-23 11:21:44,078 - ERROR - Latest price for EHAB is NaN or None. Using most recent non-NaN price: None (date: None)
+2026-12-23 11:21:44,093 - ERROR - Latest price for EME is NaN or None. Using most recent non-NaN price: 690.2999877929688 (date: 2026-12-21 00:00:00)
+2026-12-23 11:21:44,108 - ERROR - Latest price for ENVA is NaN or None. Using most recent non-NaN price: 169.4499969482422 (date: 2026-12-21 00:00:00)
+2026-12-23 11:21:44,122 - ERROR - Latest price for EOG is NaN or None. Using most recent non-NaN price: 143.57000732421875 (date: 2026-12-21 00:00:00)
+2026-12-23 11:21:44,137 - ERROR - Latest price for KMI is NaN or None. Using most recent non-NaN price: 33.099998474121094 (date: 2026-12-21 00:00:00)
+2026-12-23 11:21:44,151 - ERROR - Latest price for EPAC is NaN or None. Using most recent non-NaN price: 34.209999084472656 (date: 2026-12-21 00:00:00)
+2026-12-23 11:21:44,166 - ERROR - Latest price for EPRT is NaN or None. Using most recent non-NaN price: 28.15999984741211 (date: 2026-12-21 00:00:00)
+2026-12-23 11:21:44,180 - ERROR - Latest price for ESQ is NaN or None. Using most recent non-NaN price: 112.87999725341797 (date: 2026-12-21 00:00:00)
+2026-12-23 11:21:44,194 - ERROR - Latest price for ESTC is NaN or None. Using most recent non-NaN price: 80.69999694824219 (date: 2026-12-21 00:00:00)
+2026-12-23 11:21:44,207 - ERROR - Latest price for ETWO is NaN or None. Using most recent non-NaN price: None (date: None)
+2026-12-23 11:21:44,222 - ERROR - Latest price for EVCM is NaN or None. Using most recent non-NaN price: 5.96999979019165 (date: 2026-12-21 00:00:00)
+2026-12-23 11:21:44,236 - ERROR - Latest price for EVI is NaN or None. Using most recent non-NaN price: 17.6299991607666 (date: 2026-12-21 00:00:00)
+2026-12-23 11:21:44,251 - ERROR - Latest price for FANG is NaN or None. Using most recent non-NaN price: 171.1300048828125 (date: 2026-12-21 00:00:00)
+2026-12-23 11:21:44,265 - ERROR - Latest price for FCN is NaN or None. Using most recent non-NaN price: 206.66000366210938 (date: 2026-12-21 00:00:00)
+2026-12-23 11:21:44,279 - ERROR - Latest price for FC is NaN or None. Using most recent non-NaN price: 11.65999984741211 (date: 2026-12-21 00:00:00)
+2026-12-23 11:21:44,293 - ERROR - Latest price for FEIM is NaN or None. Using most recent non-NaN price: 104.41999816894531 (date: 2026-12-21 00:00:00)
+2026-12-23 11:21:49,293 - INFO - API request: yf.download(batch=['FERG', 'FE', 'FFWM', 'FISI', 'FIX', 'FIZZ', 'FLNG', 'FLO', 'FNMA', 'FN', 'FRPH', 'FTI', 'FTRE', 'FULT', 'FVCB', 'FVRR', 'FXNC', 'FYBR', 'GAP', 'GDEN'], period='5y', interval='1d', group_by='ticker', progress=False, auto_adjust=False)
+2026-12-23 11:21:50,477 - ERROR - 
+3 Failed downloads:
+2026-12-23 11:21:50,477 - ERROR - ['GDEN']: YFPricesMissingError('possibly delisted; no price data found  (period=5y)')
+2026-12-23 11:21:50,478 - ERROR - ['FYBR', 'FFWM']: YFPricesMissingError('possibly delisted; no price data found  (period=5y) (Yahoo error = "No data found, symbol may be delisted")')
+2026-12-23 11:21:50,525 - INFO - API request for batch ['FERG', 'FE', 'FFWM', 'FISI', 'FIX', 'FIZZ', 'FLNG', 'FLO', 'FNMA', 'FN', 'FRPH', 'FTI', 'FTRE', 'FULT', 'FVCB', 'FVRR', 'FXNC', 'FYBR', 'GAP', 'GDEN'] completed in 1.23 seconds.
+2026-12-23 11:21:50,540 - ERROR - Latest price for FERG is NaN or None. Using most recent non-NaN price: 238.86000061035156 (date: 2026-12-21 00:00:00)
+2026-12-23 11:21:50,554 - ERROR - Latest price for FE is NaN or None. Using most recent non-NaN price: 44.900001525878906 (date: 2026-12-21 00:00:00)
+2026-12-23 11:21:50,568 - ERROR - Latest price for FFWM is NaN or None. Using most recent non-NaN price: None (date: None)
+2026-12-23 11:21:50,582 - ERROR - Latest price for FISI is NaN or None. Using most recent non-NaN price: 34.83000183105469 (date: 2026-12-21 00:00:00)
+2026-12-23 11:21:50,596 - ERROR - Latest price for FIX is NaN or None. Using most recent non-NaN price: 1217.4100341796875 (date: 2026-12-21 00:00:00)
+2026-12-23 11:21:50,610 - ERROR - Latest price for FIZZ is NaN or None. Using most recent non-NaN price: 34.38999938964844 (date: 2026-12-21 00:00:00)
+2026-12-23 11:21:50,624 - ERROR - Latest price for FLNG is NaN or None. Using most recent non-NaN price: 20.969999313354492 (date: 2026-12-21 00:00:00)
+2026-12-23 11:21:50,639 - ERROR - Latest price for FLO is NaN or None. Using most recent non-NaN price: 4.559999942779541 (date: 2026-12-21 00:00:00)
+2026-12-23 11:21:50,653 - ERROR - Latest price for FNMA is NaN or None. Using most recent non-NaN price: 3.9100000858306885 (date: 2026-12-21 00:00:00)
+2026-12-23 11:21:50,667 - ERROR - Latest price for FN is NaN or None. Using most recent non-NaN price: 375.0 (date: 2026-12-21 00:00:00)
+2026-12-23 11:21:50,713 - ERROR - Latest price for FRPH is NaN or None. Using most recent non-NaN price: 17.25 (date: 2026-12-21 00:00:00)
+2026-12-23 11:21:50,727 - ERROR - Latest price for FTI is NaN or None. Using most recent non-NaN price: 61.2400016784668 (date: 2026-12-21 00:00:00)
+2026-12-23 11:21:50,742 - ERROR - Latest price for FTRE is NaN or None. Using most recent non-NaN price: 22.90999984741211 (date: 2026-12-21 00:00:00)
+2026-12-23 11:21:50,756 - ERROR - Latest price for FULT is NaN or None. Using most recent non-NaN price: 19.889999389648438 (date: 2026-12-21 00:00:00)
+2026-12-23 11:21:50,771 - ERROR - Latest price for FVCB is NaN or None. Using most recent non-NaN price: 14.65999984741211 (date: 2026-12-21 00:00:00)
+2026-12-23 11:21:50,786 - ERROR - Latest price for FVRR is NaN or None. Using most recent non-NaN price: 7.210000038146973 (date: 2026-12-21 00:00:00)
+2026-12-23 11:21:50,800 - ERROR - Latest price for FXNC is NaN or None. Using most recent non-NaN price: 26.149999618530273 (date: 2026-12-21 00:00:00)
+2026-12-23 11:21:50,814 - ERROR - Latest price for FYBR is NaN or None. Using most recent non-NaN price: None (date: None)
+2026-12-23 11:21:50,828 - ERROR - Latest price for GAP is NaN or None. Using most recent non-NaN price: 18.979999542236328 (date: 2026-12-21 00:00:00)
+2026-12-23 11:21:50,842 - ERROR - Latest price for GDEN is NaN or None. Using most recent non-NaN price: None (date: None)
+2026-12-23 11:21:55,842 - INFO - API request: yf.download(batch=['GIII', 'GILT', 'GLW', 'GNL', 'GO', 'GPK', 'GSL', 'GTIM', 'GTX', 'GXO', 'HAYW', 'HDSN', 'HLLY', 'HLMN', 'NHPAP', 'HLT', 'HNRG', 'HOG', 'HOLX', 'HPK'], period='5y', interval='1d', group_by='ticker', progress=False, auto_adjust=False)
+2026-12-23 11:21:56,824 - ERROR - 
+1 Failed download:
+2026-12-23 11:21:56,824 - ERROR - ['HOLX']: YFPricesMissingError('possibly delisted; no price data found  (period=5y) (Yahoo error = "No data found, symbol may be delisted")')
+2026-12-23 11:21:56,851 - INFO - API request for batch ['GIII', 'GILT', 'GLW', 'GNL', 'GO', 'GPK', 'GSL', 'GTIM', 'GTX', 'GXO', 'HAYW', 'HDSN', 'HLLY', 'HLMN', 'NHPAP', 'HLT', 'HNRG', 'HOG', 'HOLX', 'HPK'] completed in 1.01 seconds.
+2026-12-23 11:21:56,866 - ERROR - Latest price for GIII is NaN or None. Using most recent non-NaN price: 26.389999389648438 (date: 2026-12-21 00:00:00)
+2026-12-23 11:21:56,881 - ERROR - Latest price for GILT is NaN or None. Using most recent non-NaN price: 5.239999771118164 (date: 2026-12-21 00:00:00)
+2026-12-23 11:21:56,895 - ERROR - Latest price for GLW is NaN or None. Using most recent non-NaN price: 110.7300033569336 (date: 2026-12-21 00:00:00)
+2026-12-23 11:21:56,910 - ERROR - Latest price for GNL is NaN or None. Using most recent non-NaN price: 6.179999828338623 (date: 2026-12-21 00:00:00)
+2026-12-23 11:21:56,925 - ERROR - Latest price for GO is NaN or None. Using most recent non-NaN price: 11.149999618530273 (date: 2026-12-21 00:00:00)
+2026-12-23 11:21:56,940 - ERROR - Latest price for GPK is NaN or None. Using most recent non-NaN price: 10.039999961853027 (date: 2026-12-21 00:00:00)
+2026-12-23 11:21:56,954 - ERROR - Latest price for GSL is NaN or None. Using most recent non-NaN price: 41.130001068115234 (date: 2026-12-21 00:00:00)
+2026-12-23 11:21:56,971 - ERROR - Latest price for GTIM is NaN or None. Using most recent non-NaN price: 1.100000023841858 (date: 2026-12-21 00:00:00)
+2026-12-23 11:21:56,986 - ERROR - Latest price for GTX is NaN or None. Using most recent non-NaN price: 22.799999237060547 (date: 2026-12-21 00:00:00)
+2026-12-23 11:21:57,001 - ERROR - Latest price for GXO is NaN or None. Using most recent non-NaN price: 56.150001525878906 (date: 2026-12-21 00:00:00)
+2026-12-23 11:21:57,016 - ERROR - Latest price for HAYW is NaN or None. Using most recent non-NaN price: 14.920000076293945 (date: 2026-12-21 00:00:00)
+2026-12-23 11:21:57,030 - ERROR - Latest price for HDSN is NaN or None. Using most recent non-NaN price: 3.740000009536743 (date: 2026-12-21 00:00:00)
+2026-12-23 11:21:57,045 - ERROR - Latest price for HLLY is NaN or None. Using most recent non-NaN price: 2.440000057220459 (date: 2026-12-21 00:00:00)
+2026-12-23 11:21:57,060 - ERROR - Latest price for HLMN is NaN or None. Using most recent non-NaN price: 7.110000133514404 (date: 2026-12-21 00:00:00)
+2026-12-23 11:21:57,074 - ERROR - Latest price for NHPAP is NaN or None. Using most recent non-NaN price: 25.239999771118164 (date: 2026-09-03 00:00:00)
+2026-12-23 11:21:57,089 - ERROR - Latest price for HLT is NaN or None. Using most recent non-NaN price: 351.7699890136719 (date: 2026-12-21 00:00:00)
+2026-12-23 11:21:57,104 - ERROR - Latest price for HNRG is NaN or None. Using most recent non-NaN price: 9.75 (date: 2026-12-21 00:00:00)
+2026-12-23 11:21:57,119 - ERROR - Latest price for HOG is NaN or None. Using most recent non-NaN price: 28.889999389648438 (date: 2026-12-21 00:00:00)
+2026-12-23 11:21:57,133 - ERROR - Latest price for HOLX is NaN or None. Using most recent non-NaN price: None (date: None)
+2026-12-23 11:21:57,147 - ERROR - Latest price for HPK is NaN or None. Using most recent non-NaN price: 7.21999979019165 (date: 2026-12-21 00:00:00)
+2026-12-23 11:22:02,147 - INFO - API request: yf.download(batch=['HPQ', 'HP', 'HRMY', 'HRTG', 'HTBK', 'HWKN', 'IESC', 'IEX', 'IGT', 'INFU', 'INN', 'INTA', 'INTU', 'IRDM', 'IROQ', 'ITRN', 'ITT', 'JAMF', 'JLL', 'JMSB'], period='5y', interval='1d', group_by='ticker', progress=False, auto_adjust=False)
+2026-12-23 11:22:03,209 - ERROR - 
+4 Failed downloads:
+2026-12-23 11:22:03,209 - ERROR - ['HTBK', 'JAMF', 'IROQ']: YFPricesMissingError('possibly delisted; no price data found  (period=5y)')
+2026-12-23 11:22:03,209 - ERROR - ['IGT']: YFPricesMissingError('possibly delisted; no price data found  (period=5y) (Yahoo error = "No data found, symbol may be delisted")')
+2026-12-23 11:22:03,285 - INFO - API request for batch ['HPQ', 'HP', 'HRMY', 'HRTG', 'HTBK', 'HWKN', 'IESC', 'IEX', 'IGT', 'INFU', 'INN', 'INTA', 'INTU', 'IRDM', 'IROQ', 'ITRN', 'ITT', 'JAMF', 'JLL', 'JMSB'] completed in 1.14 seconds.
+2026-12-23 11:22:03,300 - ERROR - Latest price for HPQ is NaN or None. Using most recent non-NaN price: 31.09000015258789 (date: 2026-12-21 00:00:00)
+2026-12-23 11:22:03,315 - ERROR - Latest price for HP is NaN or None. Using most recent non-NaN price: 35.33000183105469 (date: 2026-12-21 00:00:00)
+2026-12-23 11:22:03,330 - ERROR - Latest price for HRMY is NaN or None. Using most recent non-NaN price: 41.209999084472656 (date: 2026-12-21 00:00:00)
+2026-12-23 11:22:03,345 - ERROR - Latest price for HRTG is NaN or None. Using most recent non-NaN price: 30.0 (date: 2026-12-21 00:00:00)
+2026-12-23 11:22:03,359 - ERROR - Latest price for HTBK is NaN or None. Using most recent non-NaN price: None (date: None)
+2026-12-23 11:22:03,373 - ERROR - Latest price for HWKN is NaN or None. Using most recent non-NaN price: 142.86000061035156 (date: 2026-12-21 00:00:00)
+2026-12-23 11:22:03,388 - ERROR - Latest price for IESC is NaN or None. Using most recent non-NaN price: 182.8800048828125 (date: 2026-12-21 00:00:00)
+2026-12-23 11:22:03,402 - ERROR - Latest price for IEX is NaN or None. Using most recent non-NaN price: 232.14999389648438 (date: 2026-12-21 00:00:00)
+2026-12-23 11:22:03,415 - ERROR - Latest price for IGT is NaN or None. Using most recent non-NaN price: None (date: None)
+2026-12-23 11:22:03,430 - ERROR - Latest price for INFU is NaN or None. Using most recent non-NaN price: 14.9399995803833 (date: 2026-12-21 00:00:00)
+2026-12-23 11:22:03,444 - ERROR - Latest price for INN is NaN or None. Using most recent non-NaN price: 6.860000133514404 (date: 2026-12-21 00:00:00)
+2026-12-23 11:22:03,458 - ERROR - Latest price for INTA is NaN or None. Using most recent non-NaN price: 40.95000076293945 (date: 2026-12-21 00:00:00)
+2026-12-23 11:22:03,472 - ERROR - Latest price for INTU is NaN or None. Using most recent non-NaN price: 276.4700012207031 (date: 2026-12-21 00:00:00)
+2026-12-23 11:22:03,486 - ERROR - Latest price for IRDM is NaN or None. Using most recent non-NaN price: 48.459999084472656 (date: 2026-12-16 00:00:00)
+2026-12-23 11:22:03,499 - ERROR - Latest price for IROQ is NaN or None. Using most recent non-NaN price: None (date: None)
+2026-12-23 11:22:03,513 - ERROR - Latest price for ITRN is NaN or None. Using most recent non-NaN price: 52.68000030517578 (date: 2026-12-21 00:00:00)
+2026-12-23 11:22:03,527 - ERROR - Latest price for ITT is NaN or None. Using most recent non-NaN price: 229.6699981689453 (date: 2026-12-21 00:00:00)
+2026-12-23 11:22:03,541 - ERROR - Latest price for JAMF is NaN or None. Using most recent non-NaN price: None (date: None)
+2026-12-23 11:22:03,556 - ERROR - Latest price for JLL is NaN or None. Using most recent non-NaN price: 347.44000244140625 (date: 2026-12-21 00:00:00)
+2026-12-23 11:22:03,570 - ERROR - Latest price for JMSB is NaN or None. Using most recent non-NaN price: 20.209999084472656 (date: 2026-12-21 00:00:00)
+2026-12-23 11:22:08,570 - INFO - API request: yf.download(batch=['JRSH', 'KEY', 'KEYS', 'KLIC', 'KNX', 'KO', 'KRT', 'KVUE', 'LAKE', 'LCII', 'LEA', 'LESL', 'LE', 'LII', 'LMB', 'LNG', 'LNKB', 'LUMN', 'LVLU', 'LXFR'], period='5y', interval='1d', group_by='ticker', progress=False, auto_adjust=False)
+2026-12-23 11:22:09,573 - ERROR - 
+1 Failed download:
+2026-12-23 11:22:09,573 - ERROR - ['LNKB']: YFPricesMissingError('possibly delisted; no price data found  (period=5y)')
+2026-12-23 11:22:09,599 - INFO - API request for batch ['JRSH', 'KEY', 'KEYS', 'KLIC', 'KNX', 'KO', 'KRT', 'KVUE', 'LAKE', 'LCII', 'LEA', 'LESL', 'LE', 'LII', 'LMB', 'LNG', 'LNKB', 'LUMN', 'LVLU', 'LXFR'] completed in 1.03 seconds.
+2026-12-23 11:22:09,613 - ERROR - Latest price for JRSH is NaN or None. Using most recent non-NaN price: 6.349999904632568 (date: 2026-12-21 00:00:00)
+2026-12-23 11:22:09,628 - ERROR - Latest price for KEY is NaN or None. Using most recent non-NaN price: 17.979999542236328 (date: 2026-12-21 00:00:00)
+2026-12-23 11:22:09,642 - ERROR - Latest price for KEYS is NaN or None. Using most recent non-NaN price: 329.1300048828125 (date: 2026-12-21 00:00:00)
+2026-12-23 11:22:09,657 - ERROR - Latest price for KLIC is NaN or None. Using most recent non-NaN price: 60.619998931884766 (date: 2026-12-21 00:00:00)
+2026-12-23 11:22:09,671 - ERROR - Latest price for KNX is NaN or None. Using most recent non-NaN price: 59.18000030517578 (date: 2026-12-21 00:00:00)
+2026-12-23 11:22:09,686 - ERROR - Latest price for KO is NaN or None. Using most recent non-NaN price: 92.77999877929688 (date: 2026-12-21 00:00:00)
+2026-12-23 11:22:09,701 - ERROR - Latest price for KRT is NaN or None. Using most recent non-NaN price: 35.880001068115234 (date: 2026-12-21 00:00:00)
+2026-12-23 11:22:09,714 - ERROR - Latest price for KVUE is NaN or None. Using most recent non-NaN price: 19.309999465942383 (date: 2026-10-30 00:00:00)
+2026-12-23 11:22:09,729 - ERROR - Latest price for LAKE is NaN or None. Using most recent non-NaN price: 7.25 (date: 2026-12-21 00:00:00)
+2026-12-23 11:22:09,744 - ERROR - Latest price for LCII is NaN or None. Using most recent non-NaN price: 95.69000244140625 (date: 2026-12-21 00:00:00)
+2026-12-23 11:22:09,786 - ERROR - Latest price for LEA is NaN or None. Using most recent non-NaN price: 98.11000061035156 (date: 2026-12-21 00:00:00)
+2026-12-23 11:22:09,800 - ERROR - Latest price for LESL is NaN or None. Using most recent non-NaN price: 0.02500000037252903 (date: 2026-12-21 00:00:00)
+2026-12-23 11:22:09,814 - ERROR - Latest price for LE is NaN or None. Using most recent non-NaN price: 7.210000038146973 (date: 2026-12-21 00:00:00)
+2026-12-23 11:22:09,829 - ERROR - Latest price for LII is NaN or None. Using most recent non-NaN price: 348.0 (date: 2026-12-21 00:00:00)
+2026-12-23 11:22:09,843 - ERROR - Latest price for LMB is NaN or None. Using most recent non-NaN price: 57.79999923706055 (date: 2026-12-21 00:00:00)
+2026-12-23 11:22:09,858 - ERROR - Latest price for LNG is NaN or None. Using most recent non-NaN price: 315.2799987792969 (date: 2026-12-21 00:00:00)
+2026-12-23 11:22:09,872 - ERROR - Latest price for LNKB is NaN or None. Using most recent non-NaN price: None (date: None)
+2026-12-23 11:22:09,886 - ERROR - Latest price for LUMN is NaN or None. Using most recent non-NaN price: 5.28000020980835 (date: 2026-12-21 00:00:00)
+2026-12-23 11:22:09,900 - ERROR - Latest price for LVLU is NaN or None. Using most recent non-NaN price: 4.099999904632568 (date: 2026-12-21 00:00:00)
+2026-12-23 11:22:09,913 - ERROR - Latest price for LXFR is NaN or None. Using most recent non-NaN price: 17.350000381469727 (date: 2026-11-18 00:00:00)
+2026-12-23 11:22:14,914 - INFO - API request: yf.download(batch=['LYB', 'LYV', 'L', 'MAMO', 'MAR', 'MCB', 'MCW', 'MCY', 'MDU', 'MD', 'MEG', 'MELI', 'MET', 'MGRC', 'MKL', 'MLNK', 'MNTK', 'MOH', 'MOS', 'MPTI'], period='5y', interval='1d', group_by='ticker', progress=False, auto_adjust=False)
+2026-12-23 11:22:16,008 - ERROR - 
+3 Failed downloads:
+2026-12-23 11:22:16,008 - ERROR - ['MLNK', 'MCW']: YFPricesMissingError('possibly delisted; no price data found  (period=5y) (Yahoo error = "No data found, symbol may be delisted")')
+2026-12-23 11:22:16,008 - ERROR - ['MEG']: YFPricesMissingError('possibly delisted; no price data found  (period=5y)')
+2026-12-23 11:22:16,035 - INFO - API request for batch ['LYB', 'LYV', 'L', 'MAMO', 'MAR', 'MCB', 'MCW', 'MCY', 'MDU', 'MD', 'MEG', 'MELI', 'MET', 'MGRC', 'MKL', 'MLNK', 'MNTK', 'MOH', 'MOS', 'MPTI'] completed in 1.12 seconds.
+2026-12-23 11:22:16,050 - ERROR - Latest price for LYB is NaN or None. Using most recent non-NaN price: 47.29999923706055 (date: 2026-12-21 00:00:00)
+2026-12-23 11:22:16,065 - ERROR - Latest price for LYV is NaN or None. Using most recent non-NaN price: 190.85000610351562 (date: 2026-12-21 00:00:00)
+2026-12-23 11:22:16,080 - ERROR - Latest price for L is NaN or None. Using most recent non-NaN price: 103.91999816894531 (date: 2026-12-21 00:00:00)
+2026-12-23 11:22:16,094 - ERROR - Latest price for MAMO is NaN or None. Using most recent non-NaN price: 0.9800000190734863 (date: 2026-12-21 00:00:00)
+2026-12-23 11:22:16,108 - ERROR - Latest price for MAR is NaN or None. Using most recent non-NaN price: 401.1199951171875 (date: 2026-12-21 00:00:00)
+2026-12-23 11:22:16,123 - ERROR - Latest price for MCB is NaN or None. Using most recent non-NaN price: 81.4800033569336 (date: 2026-12-21 00:00:00)
+2026-12-23 11:22:16,136 - ERROR - Latest price for MCW is NaN or None. Using most recent non-NaN price: None (date: None)
+2026-12-23 11:22:16,151 - ERROR - Latest price for MCY is NaN or None. Using most recent non-NaN price: 73.97000122070312 (date: 2026-12-21 00:00:00)
+2026-12-23 11:22:16,166 - ERROR - Latest price for MDU is NaN or None. Using most recent non-NaN price: 18.139999389648438 (date: 2026-12-21 00:00:00)
+2026-12-23 11:22:16,181 - ERROR - Latest price for MD is NaN or None. Using most recent non-NaN price: 28.489999771118164 (date: 2026-12-21 00:00:00)
+2026-12-23 11:22:16,194 - ERROR - Latest price for MEG is NaN or None. Using most recent non-NaN price: None (date: None)
+2026-12-23 11:22:16,209 - ERROR - Latest price for MELI is NaN or None. Using most recent non-NaN price: 1488.75 (date: 2026-12-21 00:00:00)
+2026-12-23 11:22:16,224 - ERROR - Latest price for MET is NaN or None. Using most recent non-NaN price: 90.4800033569336 (date: 2026-12-21 00:00:00)
+2026-12-23 11:22:16,239 - ERROR - Latest price for MGRC is NaN or None. Using most recent non-NaN price: 123.12000274658203 (date: 2026-12-21 00:00:00)
+2026-12-23 11:22:16,254 - ERROR - Latest price for MKL is NaN or None. Using most recent non-NaN price: 1838.8499755859375 (date: 2026-12-21 00:00:00)
+2026-12-23 11:22:16,268 - ERROR - Latest price for MLNK is NaN or None. Using most recent non-NaN price: None (date: None)
+2026-12-23 11:22:16,282 - ERROR - Latest price for MNTK is NaN or None. Using most recent non-NaN price: 0.8149999976158142 (date: 2026-12-21 00:00:00)
+2026-12-23 11:22:16,297 - ERROR - Latest price for MOH is NaN or None. Using most recent non-NaN price: 220.08999633789062 (date: 2026-12-21 00:00:00)
+2026-12-23 11:22:16,312 - ERROR - Latest price for MOS is NaN or None. Using most recent non-NaN price: 21.979999542236328 (date: 2026-12-21 00:00:00)
+2026-12-23 11:22:16,327 - ERROR - Latest price for MPTI is NaN or None. Using most recent non-NaN price: 67.37999725341797 (date: 2026-12-21 00:00:00)
+2026-12-23 11:22:21,327 - INFO - API request: yf.download(batch=['MRCY', 'MRVL', 'MTCH', 'MTN', 'MTSI', 'M', 'NABL', 'NBBK', 'NBHC', 'NICE', 'XIFR', 'NFBK', 'NFLX', 'NHC', 'NKSH', 'NOG', 'NPK', 'NRG', 'NSSC', 'NSTS'], period='5y', interval='1d', group_by='ticker', progress=False, auto_adjust=False)
+2026-12-23 11:22:22,355 - ERROR - 
+1 Failed download:
+2026-12-23 11:22:22,355 - ERROR - ['NSTS']: YFPricesMissingError('possibly delisted; no price data found  (period=5y)')
+2026-12-23 11:22:22,414 - INFO - API request for batch ['MRCY', 'MRVL', 'MTCH', 'MTN', 'MTSI', 'M', 'NABL', 'NBBK', 'NBHC', 'NICE', 'XIFR', 'NFBK', 'NFLX', 'NHC', 'NKSH', 'NOG', 'NPK', 'NRG', 'NSSC', 'NSTS'] completed in 1.09 seconds.
+2026-12-23 11:22:22,429 - ERROR - Latest price for MRCY is NaN or None. Using most recent non-NaN price: 92.88999938964844 (date: 2026-12-21 00:00:00)
+2026-12-23 11:22:22,444 - ERROR - Latest price for MRVL is NaN or None. Using most recent non-NaN price: 174.89999389648438 (date: 2026-12-21 00:00:00)
+2026-12-23 11:22:22,458 - ERROR - Latest price for MTCH is NaN or None. Using most recent non-NaN price: 43.970001220703125 (date: 2026-12-21 00:00:00)
+2026-12-23 11:22:22,473 - ERROR - Latest price for MTN is NaN or None. Using most recent non-NaN price: 125.97000122070312 (date: 2026-12-21 00:00:00)
+2026-12-23 11:22:22,487 - ERROR - Latest price for MTSI is NaN or None. Using most recent non-NaN price: 265.7099914550781 (date: 2026-12-21 00:00:00)
+2026-12-23 11:22:22,502 - ERROR - Latest price for M is NaN or None. Using most recent non-NaN price: 17.950000762939453 (date: 2026-12-21 00:00:00)
+2026-12-23 11:22:22,516 - ERROR - Latest price for NABL is NaN or None. Using most recent non-NaN price: 5.480000019073486 (date: 2026-12-21 00:00:00)
+2026-12-23 11:22:22,530 - ERROR - Latest price for NBBK is NaN or None. Using most recent non-NaN price: 19.969999313354492 (date: 2026-12-21 00:00:00)
+2026-12-23 11:22:22,546 - ERROR - Latest price for NBHC is NaN or None. Using most recent non-NaN price: 30.1299991607666 (date: 2026-12-21 00:00:00)
+2026-12-23 11:22:22,560 - ERROR - Latest price for NICE is NaN or None. Using most recent non-NaN price: 89.54000091552734 (date: 2026-12-21 00:00:00)
+2026-12-23 11:22:22,575 - ERROR - Latest price for XIFR is NaN or None. Using most recent non-NaN price: 5.5 (date: 2026-12-21 00:00:00)
+2026-12-23 11:22:22,589 - ERROR - Latest price for NFBK is NaN or None. Using most recent non-NaN price: 15.3100004196167 (date: 2026-07-20 00:00:00)
+2026-12-23 11:22:22,604 - ERROR - Latest price for NFLX is NaN or None. Using most recent non-NaN price: 63.06999969482422 (date: 2026-12-21 00:00:00)
+2026-12-23 11:22:22,619 - ERROR - Latest price for NHC is NaN or None. Using most recent non-NaN price: 185.0 (date: 2026-12-21 00:00:00)
+2026-12-23 11:22:22,633 - ERROR - Latest price for NKSH is NaN or None. Using most recent non-NaN price: 33.369998931884766 (date: 2026-12-21 00:00:00)
+2026-12-23 11:22:22,648 - ERROR - Latest price for NOG is NaN or None. Using most recent non-NaN price: 20.100000381469727 (date: 2026-12-21 00:00:00)
+2026-12-23 11:22:22,663 - ERROR - Latest price for NPK is NaN or None. Using most recent non-NaN price: 156.49000549316406 (date: 2026-12-21 00:00:00)
+2026-12-23 11:22:22,677 - ERROR - Latest price for NRG is NaN or None. Using most recent non-NaN price: 109.08000183105469 (date: 2026-12-21 00:00:00)
+2026-12-23 11:22:22,692 - ERROR - Latest price for NSSC is NaN or None. Using most recent non-NaN price: 31.829999923706055 (date: 2026-12-21 00:00:00)
+2026-12-23 11:22:22,706 - ERROR - Latest price for NSTS is NaN or None. Using most recent non-NaN price: None (date: None)
+2026-12-23 11:22:27,707 - INFO - API request: yf.download(batch=['NTB', 'NVDA', 'NWPP', 'TEAD', 'ODFL', 'OEC', 'OGE', 'OI', 'OLPX', 'OMF', 'OPAD', 'OPBK', 'OPCH', 'OPEN', 'OPY', 'ORRF', 'OVV', 'PAYO', 'PAYX', 'PCB'], period='5y', interval='1d', group_by='ticker', progress=False, auto_adjust=False)
+2026-12-23 11:22:28,673 - INFO - API request for batch ['NTB', 'NVDA', 'NWPP', 'TEAD', 'ODFL', 'OEC', 'OGE', 'OI', 'OLPX', 'OMF', 'OPAD', 'OPBK', 'OPCH', 'OPEN', 'OPY', 'ORRF', 'OVV', 'PAYO', 'PAYX', 'PCB'] completed in 0.97 seconds.
+2026-12-23 11:22:28,689 - ERROR - Latest price for NTB is NaN or None. Using most recent non-NaN price: 50.86000061035156 (date: 2026-12-21 00:00:00)
+2026-12-23 11:22:28,704 - ERROR - Latest price for NVDA is NaN or None. Using most recent non-NaN price: 141.44000244140625 (date: 2026-12-21 00:00:00)
+2026-12-23 11:22:28,718 - ERROR - Latest price for NWPP is NaN or None. Using most recent non-NaN price: 5.5 (date: 2026-12-21 00:00:00)
+2026-12-23 11:22:28,732 - ERROR - Latest price for TEAD is NaN or None. Using most recent non-NaN price: 0.12700000405311584 (date: 2026-12-21 00:00:00)
+2026-12-23 11:22:28,747 - ERROR - Latest price for ODFL is NaN or None. Using most recent non-NaN price: 169.4600067138672 (date: 2026-12-21 00:00:00)
+2026-12-23 11:22:28,761 - ERROR - Latest price for OEC is NaN or None. Using most recent non-NaN price: 2.559999942779541 (date: 2026-12-21 00:00:00)
+2026-12-23 11:22:28,776 - ERROR - Latest price for OGE is NaN or None. Using most recent non-NaN price: 49.72999954223633 (date: 2026-12-21 00:00:00)
+2026-12-23 11:22:28,790 - ERROR - Latest price for OI is NaN or None. Using most recent non-NaN price: 3.9600000381469727 (date: 2026-12-21 00:00:00)
+2026-12-23 11:22:28,804 - ERROR - Latest price for OLPX is NaN or None. Using most recent non-NaN price: 2.069999933242798 (date: 2026-07-07 00:00:00)
+2026-12-23 11:22:28,818 - ERROR - Latest price for OMF is NaN or None. Using most recent non-NaN price: 53.349998474121094 (date: 2026-12-21 00:00:00)
+2026-12-23 11:22:28,833 - ERROR - Latest price for OPAD is NaN or None. Using most recent non-NaN price: 0.8790000081062317 (date: 2026-12-21 00:00:00)
+2026-12-23 11:22:28,847 - ERROR - Latest price for OPBK is NaN or None. Using most recent non-NaN price: 13.510000228881836 (date: 2026-12-21 00:00:00)
+2026-12-23 11:22:28,891 - ERROR - Latest price for OPCH is NaN or None. Using most recent non-NaN price: 31.489999771118164 (date: 2026-12-21 00:00:00)
+2026-12-23 11:22:28,905 - ERROR - Latest price for OPEN is NaN or None. Using most recent non-NaN price: 1.149999976158142 (date: 2026-12-21 00:00:00)
+2026-12-23 11:22:28,919 - ERROR - Latest price for OPY is NaN or None. Using most recent non-NaN price: 80.66999816894531 (date: 2026-12-21 00:00:00)
+2026-12-23 11:22:28,933 - ERROR - Latest price for ORRF is NaN or None. Using most recent non-NaN price: 36.31999969482422 (date: 2026-12-21 00:00:00)
+2026-12-23 11:22:28,948 - ERROR - Latest price for OVV is NaN or None. Using most recent non-NaN price: 56.2400016784668 (date: 2026-12-21 00:00:00)
+2026-12-23 11:22:28,963 - ERROR - Latest price for PAYO is NaN or None. Using most recent non-NaN price: 7.210000038146973 (date: 2026-12-21 00:00:00)
+2026-12-23 11:22:28,978 - ERROR - Latest price for PAYX is NaN or None. Using most recent non-NaN price: 107.45999908447266 (date: 2026-12-21 00:00:00)
+2026-12-23 11:22:28,993 - ERROR - Latest price for PCB is NaN or None. Using most recent non-NaN price: 25.139999389648438 (date: 2026-12-21 00:00:00)
+2026-12-23 11:22:33,993 - INFO - API request: yf.download(batch=['PCOR', 'PDEX', 'PDLB', 'PD', 'PEB', 'PEP', 'PERI', 'PGR', 'PLD', 'PLTK', 'PLUS', 'PNC', 'POST', 'PRAA', 'PRG', 'PRVA', 'PSTL', 'PTEN', 'PVH', 'QDEL'], period='5y', interval='1d', group_by='ticker', progress=False, auto_adjust=False)
+2026-12-23 11:22:35,024 - INFO - API request for batch ['PCOR', 'PDEX', 'PDLB', 'PD', 'PEB', 'PEP', 'PERI', 'PGR', 'PLD', 'PLTK', 'PLUS', 'PNC', 'POST', 'PRAA', 'PRG', 'PRVA', 'PSTL', 'PTEN', 'PVH', 'QDEL'] completed in 1.03 seconds.
+2026-12-23 11:22:35,039 - ERROR - Latest price for PCOR is NaN or None. Using most recent non-NaN price: 74.55999755859375 (date: 2026-12-21 00:00:00)
+2026-12-23 11:22:35,054 - ERROR - Latest price for PDEX is NaN or None. Using most recent non-NaN price: 72.9000015258789 (date: 2026-12-21 00:00:00)
+2026-12-23 11:22:35,070 - ERROR - Latest price for PDLB is NaN or None. Using most recent non-NaN price: 19.270000457763672 (date: 2026-12-21 00:00:00)
+2026-12-23 11:22:35,086 - ERROR - Latest price for PD is NaN or None. Using most recent non-NaN price: 16.899999618530273 (date: 2026-12-21 00:00:00)
+2026-12-23 11:22:35,101 - ERROR - Latest price for PEB is NaN or None. Using most recent non-NaN price: 19.8700008392334 (date: 2026-12-21 00:00:00)
+2026-12-23 11:22:35,116 - ERROR - Latest price for PEP is NaN or None. Using most recent non-NaN price: 136.8300018310547 (date: 2026-12-21 00:00:00)
+2026-12-23 11:22:35,131 - ERROR - Latest price for PERI is NaN or None. Using most recent non-NaN price: 11.180000305175781 (date: 2026-12-21 00:00:00)
+2026-12-23 11:22:35,146 - ERROR - Latest price for PGR is NaN or None. Using most recent non-NaN price: 224.52000427246094 (date: 2026-12-21 00:00:00)
+2026-12-23 11:22:35,160 - ERROR - Latest price for PLD is NaN or None. Using most recent non-NaN price: 128.75999450683594 (date: 2026-12-21 00:00:00)
+2026-12-23 11:22:35,175 - ERROR - Latest price for PLTK is NaN or None. Using most recent non-NaN price: 1.8300000429153442 (date: 2026-12-21 00:00:00)
+2026-12-23 11:22:35,189 - ERROR - Latest price for PLUS is NaN or None. Using most recent non-NaN price: 102.70999908447266 (date: 2026-12-21 00:00:00)
+2026-12-23 11:22:35,204 - ERROR - Latest price for PNC is NaN or None. Using most recent non-NaN price: 200.1699981689453 (date: 2026-12-21 00:00:00)
+2026-12-23 11:22:35,219 - ERROR - Latest price for POST is NaN or None. Using most recent non-NaN price: 74.20999908447266 (date: 2026-12-21 00:00:00)
+2026-12-23 11:22:35,234 - ERROR - Latest price for PRAA is NaN or None. Using most recent non-NaN price: 11.130000114440918 (date: 2026-12-21 00:00:00)
+2026-12-23 11:22:35,249 - ERROR - Latest price for PRG is NaN or None. Using most recent non-NaN price: 45.41999816894531 (date: 2026-12-21 00:00:00)
+2026-12-23 11:22:35,263 - ERROR - Latest price for PRVA is NaN or None. Using most recent non-NaN price: 27.18000030517578 (date: 2026-12-21 00:00:00)
+2026-12-23 11:22:35,278 - ERROR - Latest price for PSTL is NaN or None. Using most recent non-NaN price: 22.649999618530273 (date: 2026-12-21 00:00:00)
+2026-12-23 11:22:35,293 - ERROR - Latest price for PTEN is NaN or None. Using most recent non-NaN price: 10.489999771118164 (date: 2026-12-21 00:00:00)
+2026-12-23 11:22:35,308 - ERROR - Latest price for PVH is NaN or None. Using most recent non-NaN price: 88.19000244140625 (date: 2026-12-21 00:00:00)
+2026-12-23 11:22:35,322 - ERROR - Latest price for QDEL is NaN or None. Using most recent non-NaN price: 7.949999809265137 (date: 2026-12-21 00:00:00)
+2026-12-23 11:22:40,323 - INFO - API request: yf.download(batch=['QRVO', 'RBA', 'RBKB', 'RGP', 'RLGT', 'RLX', 'RNR', 'ROCK', 'RRBI', 'RSVR', 'RXO', 'RXT', 'RYN', 'SAFE', 'SAFT', 'SAIA', 'SBSI', 'SCVL', 'SEE', 'SIEB'], period='5y', interval='1d', group_by='ticker', progress=False, auto_adjust=False)
+2026-12-23 11:22:41,265 - ERROR - 
+2 Failed downloads:
+2026-12-23 11:22:41,265 - ERROR - ['SEE', 'SCVL']: YFPricesMissingError('possibly delisted; no price data found  (period=5y)')
+2026-12-23 11:22:41,312 - INFO - API request for batch ['QRVO', 'RBA', 'RBKB', 'RGP', 'RLGT', 'RLX', 'RNR', 'ROCK', 'RRBI', 'RSVR', 'RXO', 'RXT', 'RYN', 'SAFE', 'SAFT', 'SAIA', 'SBSI', 'SCVL', 'SEE', 'SIEB'] completed in 0.99 seconds.
+2026-12-23 11:22:41,325 - ERROR - Latest price for QRVO is NaN or None. Using most recent non-NaN price: 114.16999816894531 (date: 2026-10-02 00:00:00)
+2026-12-23 11:22:41,340 - ERROR - Latest price for RBA is NaN or None. Using most recent non-NaN price: 90.55999755859375 (date: 2026-12-21 00:00:00)
+2026-12-23 11:22:41,383 - ERROR - Latest price for RBKB is NaN or None. Using most recent non-NaN price: 12.010000228881836 (date: 2026-12-21 00:00:00)
+2026-12-23 11:22:41,398 - ERROR - Latest price for RGP is NaN or None. Using most recent non-NaN price: 2.140000104904175 (date: 2026-12-21 00:00:00)
+2026-12-23 11:22:41,412 - ERROR - Latest price for RLGT is NaN or None. Using most recent non-NaN price: 9.350000381469727 (date: 2026-12-21 00:00:00)
+2026-12-23 11:22:41,428 - ERROR - Latest price for RLX is NaN or None. Using most recent non-NaN price: 1.6100000143051147 (date: 2026-12-21 00:00:00)
+2026-12-23 11:22:41,442 - ERROR - Latest price for RNR is NaN or None. Using most recent non-NaN price: 320.4800109863281 (date: 2026-12-21 00:00:00)
+2026-12-23 11:22:41,457 - ERROR - Latest price for ROCK is NaN or None. Using most recent non-NaN price: 24.969999313354492 (date: 2026-12-21 00:00:00)
+2026-12-23 11:22:41,472 - ERROR - Latest price for RRBI is NaN or None. Using most recent non-NaN price: 90.67500305175781 (date: 2026-12-21 00:00:00)
+2026-12-23 11:22:41,486 - ERROR - Latest price for RSVR is NaN or None. Using most recent non-NaN price: 11.579999923706055 (date: 2026-12-21 00:00:00)
+2026-12-23 11:22:41,501 - ERROR - Latest price for RXO is NaN or None. Using most recent non-NaN price: 29.479999542236328 (date: 2026-12-21 00:00:00)
+2026-12-23 11:22:41,515 - ERROR - Latest price for RXT is NaN or None. Using most recent non-NaN price: 2.109999895095825 (date: 2026-12-21 00:00:00)
+2026-12-23 11:22:41,529 - ERROR - Latest price for RYN is NaN or None. Using most recent non-NaN price: 18.3700008392334 (date: 2026-12-21 00:00:00)
+2026-12-23 11:22:41,544 - ERROR - Latest price for SAFE is NaN or None. Using most recent non-NaN price: 8.729999542236328 (date: 2026-12-21 00:00:00)
+2026-12-23 11:22:41,558 - ERROR - Latest price for SAFT is NaN or None. Using most recent non-NaN price: 104.16999816894531 (date: 2026-12-21 00:00:00)
+2026-12-23 11:22:41,573 - ERROR - Latest price for SAIA is NaN or None. Using most recent non-NaN price: 313.8800048828125 (date: 2026-12-21 00:00:00)
+2026-12-23 11:22:41,587 - ERROR - Latest price for SBSI is NaN or None. Using most recent non-NaN price: 28.299999237060547 (date: 2026-12-21 00:00:00)
+2026-12-23 11:22:41,600 - ERROR - Latest price for SCVL is NaN or None. Using most recent non-NaN price: None (date: None)
+2026-12-23 11:22:41,614 - ERROR - Latest price for SEE is NaN or None. Using most recent non-NaN price: None (date: None)
+2026-12-23 11:22:41,628 - ERROR - Latest price for SIEB is NaN or None. Using most recent non-NaN price: 1.9199999570846558 (date: 2026-12-21 00:00:00)
+2026-12-23 11:22:46,629 - INFO - API request: yf.download(batch=['SMBC', 'SM', 'SNA', 'SND', 'SNEX', 'SOHO', 'SONO', 'STEL', 'SVV', 'SWIM', 'SWKS', 'TALO', 'TBLA', 'TCBK', 'TER', 'TH', 'TMP', 'TREE', 'TRGP', 'TRNS'], period='5y', interval='1d', group_by='ticker', progress=False, auto_adjust=False)
+2026-12-23 11:22:47,841 - ERROR - 
+2 Failed downloads:
+2026-12-23 11:22:47,841 - ERROR - ['STEL', 'SOHO']: YFPricesMissingError('possibly delisted; no price data found  (period=5y) (Yahoo error = "No data found, symbol may be delisted")')
+2026-12-23 11:22:47,870 - INFO - API request for batch ['SMBC', 'SM', 'SNA', 'SND', 'SNEX', 'SOHO', 'SONO', 'STEL', 'SVV', 'SWIM', 'SWKS', 'TALO', 'TBLA', 'TCBK', 'TER', 'TH', 'TMP', 'TREE', 'TRGP', 'TRNS'] completed in 1.24 seconds.
+2026-12-23 11:22:47,886 - ERROR - Latest price for SMBC is NaN or None. Using most recent non-NaN price: 58.58000183105469 (date: 2026-12-21 00:00:00)
+2026-12-23 11:22:47,901 - ERROR - Latest price for SM is NaN or None. Using most recent non-NaN price: 29.459999084472656 (date: 2026-12-21 00:00:00)
+2026-12-23 11:22:47,916 - ERROR - Latest price for SNA is NaN or None. Using most recent non-NaN price: 344.0299987792969 (date: 2026-12-21 00:00:00)
+2026-12-23 11:22:47,931 - ERROR - Latest price for SND is NaN or None. Using most recent non-NaN price: 5.130000114440918 (date: 2026-12-21 00:00:00)
+2026-12-23 11:22:47,946 - ERROR - Latest price for SNEX is NaN or None. Using most recent non-NaN price: 36.7599983215332 (date: 2026-12-21 00:00:00)
+2026-12-23 11:22:47,960 - ERROR - Latest price for SOHO is NaN or None. Using most recent non-NaN price: None (date: None)
+2026-12-23 11:22:47,974 - ERROR - Latest price for SONO is NaN or None. Using most recent non-NaN price: 20.8799991607666 (date: 2026-12-21 00:00:00)
+2026-12-23 11:22:47,987 - ERROR - Latest price for STEL is NaN or None. Using most recent non-NaN price: None (date: None)
+2026-12-23 11:22:48,002 - ERROR - Latest price for SVV is NaN or None. Using most recent non-NaN price: 9.619999885559082 (date: 2026-12-21 00:00:00)
+2026-12-23 11:22:48,016 - ERROR - Latest price for SWIM is NaN or None. Using most recent non-NaN price: 8.65999984741211 (date: 2026-12-21 00:00:00)
+2026-12-23 11:22:48,030 - ERROR - Latest price for SWKS is NaN or None. Using most recent non-NaN price: 79.30000305175781 (date: 2026-12-21 00:00:00)
+2026-12-23 11:22:48,045 - ERROR - Latest price for TALO is NaN or None. Using most recent non-NaN price: 13.800000190734863 (date: 2026-12-21 00:00:00)
+2026-12-23 11:22:48,059 - ERROR - Latest price for TBLA is NaN or None. Using most recent non-NaN price: 1.934999942779541 (date: 2026-12-21 00:00:00)
+2026-12-23 11:22:48,073 - ERROR - Latest price for TCBK is NaN or None. Using most recent non-NaN price: 44.25 (date: 2026-12-21 00:00:00)
+2026-12-23 11:22:48,087 - ERROR - Latest price for TER is NaN or None. Using most recent non-NaN price: 244.30999755859375 (date: 2026-12-21 00:00:00)
+2026-12-23 11:22:48,102 - ERROR - Latest price for TH is NaN or None. Using most recent non-NaN price: 12.819999694824219 (date: 2026-12-21 00:00:00)
+2026-12-23 11:22:48,117 - ERROR - Latest price for TMP is NaN or None. Using most recent non-NaN price: 84.56999969482422 (date: 2026-12-21 00:00:00)
+2026-12-23 11:22:48,159 - ERROR - Latest price for TREE is NaN or None. Using most recent non-NaN price: 39.970001220703125 (date: 2026-12-21 00:00:00)
+2026-12-23 11:22:48,174 - ERROR - Latest price for TRGP is NaN or None. Using most recent non-NaN price: 308.510009765625 (date: 2026-12-21 00:00:00)
+2026-12-23 11:22:48,189 - ERROR - Latest price for TRNS is NaN or None. Using most recent non-NaN price: 106.9800033569336 (date: 2026-12-21 00:00:00)
+2026-12-23 11:22:53,189 - INFO - API request: yf.download(batch=['TRUP', 'TSCO', 'TSEM', 'TSLA', 'TTMI', 'TUSK', 'TXNM', 'UDR', 'UIS', 'UI', 'ULTA', 'UMBF', 'UPBD', 'UPWK', 'URI', 'USPH', 'UUU', 'VATE', 'VBIX', 'VITL'], period='5y', interval='1d', group_by='ticker', progress=False, auto_adjust=False)
+2026-12-23 11:22:54,156 - ERROR - 
+2 Failed downloads:
+2026-12-23 11:22:54,156 - ERROR - ['UUU', 'VBIX']: YFPricesMissingError('possibly delisted; no price data found  (period=5y)')
+2026-12-23 11:22:54,181 - INFO - API request for batch ['TRUP', 'TSCO', 'TSEM', 'TSLA', 'TTMI', 'TUSK', 'TXNM', 'UDR', 'UIS', 'UI', 'ULTA', 'UMBF', 'UPBD', 'UPWK', 'URI', 'USPH', 'UUU', 'VATE', 'VBIX', 'VITL'] completed in 0.99 seconds.
+2026-12-23 11:22:54,195 - ERROR - Latest price for TRUP is NaN or None. Using most recent non-NaN price: 40.36000061035156 (date: 2026-12-21 00:00:00)
+2026-12-23 11:22:54,210 - ERROR - Latest price for TSCO is NaN or None. Using most recent non-NaN price: 34.65999984741211 (date: 2026-12-21 00:00:00)
+2026-12-23 11:22:54,224 - ERROR - Latest price for TSEM is NaN or None. Using most recent non-NaN price: 146.41000366210938 (date: 2026-12-21 00:00:00)
+2026-12-23 11:22:54,238 - ERROR - Latest price for TSLA is NaN or None. Using most recent non-NaN price: 391.5400085449219 (date: 2026-12-21 00:00:00)
+2026-12-23 11:22:54,252 - ERROR - Latest price for TTMI is NaN or None. Using most recent non-NaN price: 74.7699966430664 (date: 2026-12-21 00:00:00)
+2026-12-23 11:22:54,266 - ERROR - Latest price for TUSK is NaN or None. Using most recent non-NaN price: 3.25 (date: 2026-12-21 00:00:00)
+2026-12-23 11:22:54,281 - ERROR - Latest price for TXNM is NaN or None. Using most recent non-NaN price: 59.220001220703125 (date: 2026-12-21 00:00:00)
+2026-12-23 11:22:54,296 - ERROR - Latest price for UDR is NaN or None. Using most recent non-NaN price: 37.189998626708984 (date: 2026-12-21 00:00:00)
+2026-12-23 11:22:54,311 - ERROR - Latest price for UIS is NaN or None. Using most recent non-NaN price: 2.930000066757202 (date: 2026-12-21 00:00:00)
+2026-12-23 11:22:54,326 - ERROR - Latest price for UI is NaN or None. Using most recent non-NaN price: 808.7899780273438 (date: 2026-12-21 00:00:00)
+2026-12-23 11:22:54,341 - ERROR - Latest price for ULTA is NaN or None. Using most recent non-NaN price: 611.4299926757812 (date: 2026-12-21 00:00:00)
+2026-12-23 11:22:54,356 - ERROR - Latest price for UMBF is NaN or None. Using most recent non-NaN price: 114.7699966430664 (date: 2026-12-21 00:00:00)
+2026-12-23 11:22:54,371 - ERROR - Latest price for UPBD is NaN or None. Using most recent non-NaN price: 30.479999542236328 (date: 2026-12-21 00:00:00)
+2026-12-23 11:22:54,385 - ERROR - Latest price for UPWK is NaN or None. Using most recent non-NaN price: 7.179999828338623 (date: 2026-12-21 00:00:00)
+2026-12-23 11:22:54,399 - ERROR - Latest price for URI is NaN or None. Using most recent non-NaN price: 1107.239990234375 (date: 2026-12-21 00:00:00)
+2026-12-23 11:22:54,413 - ERROR - Latest price for USPH is NaN or None. Using most recent non-NaN price: 98.88999938964844 (date: 2026-12-21 00:00:00)
+2026-12-23 11:22:54,426 - ERROR - Latest price for UUU is NaN or None. Using most recent non-NaN price: None (date: None)
+2026-12-23 11:22:54,440 - ERROR - Latest price for VATE is NaN or None. Using most recent non-NaN price: 2.930000066757202 (date: 2026-12-21 00:00:00)
+2026-12-23 11:22:54,453 - ERROR - Latest price for VBIX is NaN or None. Using most recent non-NaN price: None (date: None)
+2026-12-23 11:22:54,467 - ERROR - Latest price for VITL is NaN or None. Using most recent non-NaN price: 9.880000114440918 (date: 2026-12-21 00:00:00)
+2026-12-23 11:22:59,468 - INFO - API request: yf.download(batch=['VLO', 'VMD', 'VNDA', 'VRSN', 'VSCO', 'VST', 'VTOL', 'VZ', 'WCN', 'WEN', 'WEX', 'WHLR', 'WH', 'WING', 'WLFC', 'WMT', 'WOR', 'WOW', 'WSBC', 'WS'], period='5y', interval='1d', group_by='ticker', progress=False, auto_adjust=False)
+2026-12-23 11:23:00,552 - ERROR - 
+2 Failed downloads:
+2026-12-23 11:23:00,552 - ERROR - ['VSCO']: YFPricesMissingError('possibly delisted; no price data found  (period=5y)')
+2026-12-23 11:23:00,552 - ERROR - ['WOW']: YFPricesMissingError('possibly delisted; no price data found  (period=5y) (Yahoo error = "No data found, symbol may be delisted")')
+2026-12-23 11:23:00,606 - INFO - API request for batch ['VLO', 'VMD', 'VNDA', 'VRSN', 'VSCO', 'VST', 'VTOL', 'VZ', 'WCN', 'WEN', 'WEX', 'WHLR', 'WH', 'WING', 'WLFC', 'WMT', 'WOR', 'WOW', 'WSBC', 'WS'] completed in 1.14 seconds.
+2026-12-23 11:23:00,621 - ERROR - Latest price for VLO is NaN or None. Using most recent non-NaN price: 360.9800109863281 (date: 2026-12-21 00:00:00)
+2026-12-23 11:23:00,635 - ERROR - Latest price for VMD is NaN or None. Using most recent non-NaN price: 9.430000305175781 (date: 2026-12-21 00:00:00)
+2026-12-23 11:23:00,649 - ERROR - Latest price for VNDA is NaN or None. Using most recent non-NaN price: 5.059999942779541 (date: 2026-12-21 00:00:00)
+2026-12-23 11:23:00,663 - ERROR - Latest price for VRSN is NaN or None. Using most recent non-NaN price: 332.69000244140625 (date: 2026-12-21 00:00:00)
+2026-12-23 11:23:00,676 - ERROR - Latest price for VSCO is NaN or None. Using most recent non-NaN price: None (date: None)
+2026-12-23 11:23:00,690 - ERROR - Latest price for VST is NaN or None. Using most recent non-NaN price: 148.89999389648438 (date: 2026-12-21 00:00:00)
+2026-12-23 11:23:00,704 - ERROR - Latest price for VTOL is NaN or None. Using most recent non-NaN price: 40.08000183105469 (date: 2026-12-21 00:00:00)
+2026-12-23 11:23:00,718 - ERROR - Latest price for VZ is NaN or None. Using most recent non-NaN price: 50.18000030517578 (date: 2026-12-21 00:00:00)
+2026-12-23 11:23:00,732 - ERROR - Latest price for WCN is NaN or None. Using most recent non-NaN price: 169.92999267578125 (date: 2026-12-21 00:00:00)
+2026-12-23 11:23:00,746 - ERROR - Latest price for WEN is NaN or None. Using most recent non-NaN price: 9.699999809265137 (date: 2026-12-21 00:00:00)
+2026-12-23 11:23:00,760 - ERROR - Latest price for WEX is NaN or None. Using most recent non-NaN price: 176.1999969482422 (date: 2026-12-21 00:00:00)
+2026-12-23 11:23:00,774 - ERROR - Latest price for WHLR is NaN or None. Using most recent non-NaN price: 0.3089999854564667 (date: 2026-12-21 00:00:00)
+2026-12-23 11:23:00,788 - ERROR - Latest price for WH is NaN or None. Using most recent non-NaN price: 75.54000091552734 (date: 2026-12-21 00:00:00)
+2026-12-23 11:23:00,802 - ERROR - Latest price for WING is NaN or None. Using most recent non-NaN price: 154.8300018310547 (date: 2026-12-21 00:00:00)
+2026-12-23 11:23:00,816 - ERROR - Latest price for WLFC is NaN or None. Using most recent non-NaN price: 37.95000076293945 (date: 2026-12-21 00:00:00)
+2026-12-23 11:23:00,830 - ERROR - Latest price for WMT is NaN or None. Using most recent non-NaN price: 121.66000366210938 (date: 2026-12-21 00:00:00)
+2026-12-23 11:23:00,844 - ERROR - Latest price for WOR is NaN or None. Using most recent non-NaN price: 66.61000061035156 (date: 2026-12-21 00:00:00)
+2026-12-23 11:23:00,856 - ERROR - Latest price for WOW is NaN or None. Using most recent non-NaN price: None (date: None)
+2026-12-23 11:23:00,870 - ERROR - Latest price for WSBC is NaN or None. Using most recent non-NaN price: 30.90999984741211 (date: 2026-12-21 00:00:00)
+2026-12-23 11:23:00,884 - ERROR - Latest price for WS is NaN or None. Using most recent non-NaN price: 35.29999923706055 (date: 2026-12-21 00:00:00)
+2026-12-23 11:23:05,884 - INFO - API request: yf.download(batch=['WTRG', 'WTW', 'XHR', 'XIN', 'XNET', 'XPEL', 'YORW', 'YUMC', 'ZIMV', 'GTM'], period='5y', interval='1d', group_by='ticker', progress=False, auto_adjust=False)
+2026-12-23 11:23:06,603 - ERROR - 
+2 Failed downloads:
+2026-12-23 11:23:06,603 - ERROR - ['ZIMV', 'XIN']: YFPricesMissingError('possibly delisted; no price data found  (period=5y) (Yahoo error = "No data found, symbol may be delisted")')
+2026-12-23 11:23:06,617 - INFO - API request for batch ['WTRG', 'WTW', 'XHR', 'XIN', 'XNET', 'XPEL', 'YORW', 'YUMC', 'ZIMV', 'GTM'] completed in 0.73 seconds.
+2026-12-23 11:23:06,631 - ERROR - Latest price for WTRG is NaN or None. Using most recent non-NaN price: 45.91999816894531 (date: 2026-12-21 00:00:00)
+2026-12-23 11:23:06,645 - ERROR - Latest price for WTW is NaN or None. Using most recent non-NaN price: 348.5400085449219 (date: 2026-12-21 00:00:00)
+2026-12-23 11:23:06,659 - ERROR - Latest price for XHR is NaN or None. Using most recent non-NaN price: 19.969999313354492 (date: 2026-12-21 00:00:00)
+2026-12-23 11:23:06,672 - ERROR - Latest price for XIN is NaN or None. Using most recent non-NaN price: None (date: None)
+2026-12-23 11:23:06,686 - ERROR - Latest price for XNET is NaN or None. Using most recent non-NaN price: 3.200000047683716 (date: 2026-12-21 00:00:00)
+2026-12-23 11:23:06,700 - ERROR - Latest price for XPEL is NaN or None. Using most recent non-NaN price: 35.43000030517578 (date: 2026-12-21 00:00:00)
+2026-12-23 11:23:06,714 - ERROR - Latest price for YORW is NaN or None. Using most recent non-NaN price: 30.440000534057617 (date: 2026-12-21 00:00:00)
+2026-12-23 11:23:06,728 - ERROR - Latest price for YUMC is NaN or None. Using most recent non-NaN price: 51.560001373291016 (date: 2026-12-21 00:00:00)
+2026-12-23 11:23:06,741 - ERROR - Latest price for ZIMV is NaN or None. Using most recent non-NaN price: None (date: None)
+2026-12-23 11:23:06,755 - ERROR - Latest price for GTM is NaN or None. Using most recent non-NaN price: 2.3299999237060547 (date: 2026-12-21 00:00:00)
+2026-12-23 11:23:11,778 - INFO - Summary JSON created: public/companies-data/companies.json
+2026-12-23 11:23:11,778 - INFO - Script completed in 128.23 seconds.
+2026-12-23 11:23:11,778 - INFO - API batches processed: 20
+2026-12-23 11:23:11,778 - INFO - Company JSON files created: 390
